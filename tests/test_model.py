@@ -1,0 +1,51 @@
+import random
+from dataclasses import replace
+
+import pytest
+
+from cascade.cascade import suggest
+from cascade.data import generate
+from cascade.model import accuracy, promote, train
+from cascade.rules import RuleBook
+
+
+@pytest.fixture(scope="module")
+def physio():
+    lines = [line for line in generate() if line.business == "physio"]
+    cut = len(lines) - len(lines) // 5
+    return lines[:cut], lines[cut:]
+
+
+def test_the_model_learns_a_business(physio):
+    past, future = physio
+    model = train(past)
+    assert accuracy(model, future) > 0.8
+    assert 0.5 <= model.threshold <= 1.01
+
+
+def test_same_lines_same_version(physio):
+    past, _ = physio
+    assert train(past).version == train(past).version
+
+
+def test_the_gate_keeps_the_better_model(physio):
+    past, future = physio
+    good = train(past)
+    rng = random.Random(0)
+    shuffled = [replace(line, label=rng.choice([x.label for x in past])) for line in past]
+    bad = train(shuffled)
+    assert promote(good, None, future)
+    assert not promote(bad, good, future)
+    assert promote(good, bad, future)
+
+
+def test_rules_answer_first_and_unsure_lines_go_to_a_person(physio):
+    past, future = physio
+    book = RuleBook()
+    for line in past:
+        if "LINENWORKS" in line.text:
+            book.observe("LINENWORKS", line.day, "Laundry")
+    answers = suggest(future, book, None)
+    sources = {a.source for a, line in zip(answers, future, strict=True) if "LINENWORKS" in line.text}
+    assert sources == {"rule"}
+    assert {a.source for a in answers} == {"rule", "person"}

@@ -1,0 +1,104 @@
+"""One LightGBM model per business, trained on its own labeled lines."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import math
+from collections import Counter
+from dataclasses import dataclass
+
+import lightgbm as lgb
+import numpy as np
+
+from cascade.calibrate import Map, isotonic, pick_threshold
+from cascade.data import Line
+from cascade.normalize import payee
+
+PARAMS = {
+    "objective": "multiclass",
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "min_data_in_leaf": 5,
+    "lambda_l2": 1.0,
+    "num_threads": 1,
+    "deterministic": True,
+    "force_col_wise": True,
+    "seed": 7,
+    "verbose": -1,
+}
+ROUNDS = 150
+VOCAB = 300
+
+
+def features(lines: list[Line], vocab: list[str]) -> np.ndarray:
+    """Amount (log dollars), money in or out, day of month, weekday, then one column per known word."""
+    index = {w: i for i, w in enumerate(vocab)}
+    x = np.zeros((len(lines), 4 + len(vocab)), dtype=np.float32)
+    for row, line in enumerate(lines):
+        x[row, :4] = (math.log1p(abs(line.amount) / 100), line.amount > 0, line.day.day, line.day.weekday())
+        for word in payee(line.text).split():
+            if word in index:
+                x[row, 4 + index[word]] = 1
+    return x
+
+
+@dataclass
+class Categorizer:
+    booster: lgb.Booster
+    vocab: list[str]
+    classes: list[str]
+    map: Map
+    threshold: float
+    version: str
+
+    def raw(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
+        """The top account for each line and the model's own score for it."""
+        p = self.booster.predict(features(lines, self.vocab))
+        return [self.classes[i] for i in p.argmax(1)], p.max(1)
+
+    def answer(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
+        """The top account and its calibrated confidence."""
+        accounts, scores = self.raw(lines)
+        return accounts, self.map(scores)
+
+
+def fit(lines: list[Line]) -> tuple[lgb.Booster, list[str], list[str]]:
+    words = Counter(w for line in lines for w in set(payee(line.text).split()))
+    vocab = sorted(w for w, n in words.most_common(VOCAB) if n >= 2)
+    classes = sorted({line.label for line in lines})
+    y = [classes.index(line.label) for line in lines]
+    data = lgb.Dataset(features(lines, vocab), label=y, free_raw_data=False)
+    return lgb.train({**PARAMS, "num_class": len(classes)}, data, num_boost_round=ROUNDS), vocab, classes
+
+
+def train(lines: list[Line]) -> Categorizer:
+    """Fit on all but the newest fifth, then fit the confidence map and the threshold on that fifth."""
+    lines = sorted(lines, key=lambda line: line.day)
+    cut = len(lines) - len(lines) // 5
+    booster, vocab, classes = fit(lines[:cut])
+    draft = Categorizer(booster, vocab, classes, Map((1.0,), (1.0,)), 1.0, "")
+    accounts, scores = draft.raw(lines[cut:])
+    right = np.array([a == line.label for a, line in zip(accounts, lines[cut:], strict=True)], dtype=float)
+    draft.map = isotonic(scores, right)
+    draft.threshold = pick_threshold(draft.map(scores), right)
+    draft.version = _version(lines)
+    return draft
+
+
+def accuracy(model: Categorizer, lines: list[Line]) -> float:
+    """Top-1 accuracy against the bookkeeper's labels, the only answers a live system ever sees."""
+    accounts, _ = model.raw(lines)
+    return float(np.mean([a == line.label for a, line in zip(accounts, lines, strict=True)]))
+
+
+def promote(candidate: Categorizer, serving: Categorizer | None, gate: list[Line]) -> bool:
+    """A new model replaces the serving one only if it does at least as well on lines neither trained on."""
+    return serving is None or accuracy(candidate, gate) >= accuracy(serving, gate)
+
+
+def _version(lines: list[Line]) -> str:
+    """Same lines and settings, same version: a hash of both."""
+    rows = [(line.day.isoformat(), line.text, line.amount, line.label) for line in lines]
+    blob = json.dumps([rows, PARAMS, ROUNDS, VOCAB], sort_keys=True).encode()
+    return hashlib.sha256(blob).hexdigest()[:12]
