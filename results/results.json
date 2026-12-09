@@ -528,10 +528,10 @@
   },
   "latency": {
     "rules": 500,
-    "rule_us_p50": 1.667,
-    "rule_us_p95": 1.792,
-    "model_ms_p50": 0.057,
-    "model_ms_p95": 0.063
+    "rule_us_p50": 1.625,
+    "rule_us_p95": 1.875,
+    "model_ms_p50": 0.058,
+    "model_ms_p95": 0.068
   },
   "lifecycle": {
     "business": "cafe",
@@ -929,5 +929,124 @@
       "person": 0.1217
     },
     "rules_approved": 67
+  },
+  "replay_rules_only": {
+    "months": [
+      {
+        "month": 1,
+        "lines": 193,
+        "rule right": 0.3523,
+        "rule wrong": 0.0,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.6477
+      },
+      {
+        "month": 2,
+        "lines": 150,
+        "rule right": 0.5133,
+        "rule wrong": 0.0,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.4867
+      },
+      {
+        "month": 3,
+        "lines": 175,
+        "rule right": 0.5886,
+        "rule wrong": 0.0,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.4114
+      },
+      {
+        "month": 4,
+        "lines": 162,
+        "rule right": 0.7099,
+        "rule wrong": 0.0062,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.284
+      },
+      {
+        "month": 5,
+        "lines": 152,
+        "rule right": 0.75,
+        "rule wrong": 0.0132,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.2368
+      },
+      {
+        "month": 6,
+        "lines": 159,
+        "rule right": 0.6667,
+        "rule wrong": 0.0126,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.3208
+      },
+      {
+        "month": 7,
+        "lines": 167,
+        "rule right": 0.7246,
+        "rule wrong": 0.012,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.2635
+      },
+      {
+        "month": 8,
+        "lines": 159,
+        "rule right": 0.6918,
+        "rule wrong": 0.0377,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.2704
+      },
+      {
+        "month": 9,
+        "lines": 170,
+        "rule right": 0.6941,
+        "rule wrong": 0.0059,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.3
+      },
+      {
+        "month": 10,
+        "lines": 168,
+        "rule right": 0.75,
+        "rule wrong": 0.0357,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.2143
+      },
+      {
+        "month": 11,
+        "lines": 164,
+        "rule right": 0.7317,
+        "rule wrong": 0.0244,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.2439
+      },
+      {
+        "month": 12,
+        "lines": 181,
+        "rule right": 0.6685,
+        "rule wrong": 0.0055,
+        "model right": 0.0,
+        "model wrong": 0.0,
+        "person": 0.326
+      }
+    ],
+    "nov_dec": {
+      "rule right": 0.6986,
+      "rule wrong": 0.0145,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.287
+    }
   }
 }

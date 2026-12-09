@@ -160,7 +160,7 @@ def latency(model: Categorizer, lines: list[Line]) -> dict:
     }
 
 
-def replay(lines: list[Line], every: int = 100, start: int = 200) -> dict:
+def replay(lines: list[Line], every: int = 100, start: int = 200, use_model: bool = True) -> dict:
     """Live through the year one day at a time. The system suggests, the bookkeeper decides, the system learns."""
     months: list[Counter] = [Counter() for _ in range(12)]
     retrains = promoted = 0
@@ -177,7 +177,7 @@ def replay(lines: list[Line], every: int = 100, start: int = 200) -> dict:
                 months[day.month - 1][outcome(answer, line)] += 1
                 book.observe(payee(line.text), line.day, line.label)
                 labeled.append(line)
-                if len(labeled) >= start and len(labeled) % every == 0:
+                if use_model and len(labeled) >= start and len(labeled) % every == 0:
                     gate = len(labeled) // 5
                     candidate = train(labeled[:-gate])
                     retrains += 1
@@ -222,6 +222,7 @@ def main() -> None:
     newest, models, scored = evaluate(trains["newest"], tests["newest"])
     new_merchants, _, _ = evaluate(trains["new_merchants"], tests["new_merchants"])
     year = replay(lines)
+    rules_only = replay(lines, use_model=False)
     results = {
         "data": {"lines": len(lines), "businesses": 3, "seed": SEED, "golden_sha256": digest[:12]},
         "newest": newest,
@@ -232,6 +233,7 @@ def main() -> None:
         "latency": latency(models["cafe"], tests["newest"]),
         "lifecycle": lifecycle(year.pop("books")["cafe"]),
         "replay": year,
+        "replay_rules_only": {"months": rules_only["months"], "nov_dec": rules_only["nov_dec"]},
     }
     out = ROOT / "results" / "results.json"
     out.parent.mkdir(exist_ok=True)
