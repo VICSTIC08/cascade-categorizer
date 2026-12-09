@@ -1,0 +1,55 @@
+"""Make a confidence of 0.9 mean "right 9 times in 10"."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+import numpy as np
+
+
+@dataclass(frozen=True)
+class Map:
+    """A never-decreasing curve from the model's raw score to how often it was right."""
+
+    x: tuple[float, ...]
+    y: tuple[float, ...]
+
+    def __call__(self, raw: np.ndarray | float) -> np.ndarray:
+        # Anchored at (0, 0) so a score lower than anything seen in validation never reads as sure.
+        return np.interp(raw, (0.0, *self.x), (0.0, *self.y))
+
+
+def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
+    """Pool adjacent violators: sort by score, then merge neighbours until accuracy never goes down."""
+    order = np.argsort(scores, kind="stable")
+    blocks: list[list[float]] = []  # [sum right, count, sum score]
+    for s, r in zip(scores[order], right[order], strict=True):
+        blocks.append([float(r), 1.0, float(s)])
+        while len(blocks) > 1 and blocks[-2][0] / blocks[-2][1] >= blocks[-1][0] / blocks[-1][1]:
+            hits, n, total = blocks.pop()
+            blocks[-1][0] += hits
+            blocks[-1][1] += n
+            blocks[-1][2] += total
+    return Map(tuple(b[2] / b[1] for b in blocks), tuple(b[0] / b[1] for b in blocks))
+
+
+def reliability(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> list[tuple[float, float, int]]:
+    """(mean confidence, accuracy, count) for each non-empty bin of equal width."""
+    which = np.minimum((conf * bins).astype(int), bins - 1)
+    return [
+        (float(conf[which == b].mean()), float(right[which == b].mean()), int((which == b).sum()))
+        for b in range(bins)
+        if (which == b).any()
+    ]
+
+
+def ece(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> float:
+    """Expected calibration error: the gap between confidence and accuracy, averaged over bins by size."""
+    return sum(n * abs(c - a) for c, a, n in reliability(conf, right, bins)) / len(conf)
+
+
+def pick_threshold(conf: np.ndarray, right: np.ndarray, precision: float = 0.95, floor: float = 0.5) -> float:
+    """The lowest bar where the answers at or above it are still right `precision` of the time.
+    Above 1 when no bar gets there, so the model answers nothing."""
+    passing = [t for t in set(conf.tolist()) if right[conf >= t].mean() >= precision]
+    return max(min(passing), floor) if passing else 1.01

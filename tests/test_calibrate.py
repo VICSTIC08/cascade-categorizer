@@ -1,0 +1,42 @@
+import numpy as np
+import pytest
+
+from cascade.calibrate import ece, isotonic, pick_threshold
+
+
+def test_isotonic_never_goes_down():
+    rng = np.random.default_rng(0)
+    scores = rng.random(500)
+    right = (rng.random(500) < scores**2).astype(float)
+    fitted = isotonic(scores, right)
+    assert all(a <= b for a, b in zip(fitted.y, fitted.y[1:], strict=False))
+    grid = fitted(np.linspace(0, 1, 101))
+    assert np.all(np.diff(grid) >= 0)
+
+
+def test_isotonic_pools_a_violation():
+    # Right, wrong, right, right: the first two pool to 0.5.
+    fitted = isotonic(np.array([0.1, 0.2, 0.3, 0.4]), np.array([1.0, 0.0, 1.0, 1.0]))
+    assert fitted.y == (0.5, 1.0)
+    assert fitted.x == pytest.approx((0.15, 0.35))
+
+
+def test_a_score_below_anything_seen_is_not_sure():
+    fitted = isotonic(np.array([0.8, 0.9]), np.array([1.0, 1.0]))
+    assert fitted(0.425) == pytest.approx(0.5)
+    assert fitted(0.0) == 0.0
+
+
+def test_ece_is_zero_when_confidence_matches_accuracy():
+    conf = np.array([0.75] * 4 + [0.95] * 20)
+    right = np.array([1, 1, 1, 0] + [1] * 19 + [0], dtype=float)
+    assert ece(conf, right) < 1e-9
+    assert abs(ece(np.full(10, 0.9), np.zeros(10)) - 0.9) < 1e-9
+
+
+def test_pick_threshold_keeps_precision():
+    conf = np.array([0.99, 0.98, 0.97, 0.9, 0.8, 0.7])
+    right = np.array([1, 1, 1, 1, 0, 0], dtype=float)
+    bar = pick_threshold(conf, right, precision=0.95)
+    assert bar == 0.9
+    assert pick_threshold(conf, np.zeros(6)) > 1
