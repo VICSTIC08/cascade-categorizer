@@ -1,0 +1,399 @@
+{"account": "Food and supplies", "amount": -44392, "business": "cafe", "day": "2025-10-18", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS PREAUTH"}
+{"account": "Owner draws", "amount": -5315, "business": "cafe", "day": "2025-10-18", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7171"}
+{"account": "Food and supplies", "amount": -28309, "business": "cafe", "day": "2025-10-19", "label": "Food and supplies", "merchant": "MEGAMART", "text": "MEGAMART 1612"}
+{"account": "Food and supplies", "amount": -61149, "business": "cafe", "day": "2025-10-20", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "DAIRYFRESH DISTRIBUTION 9647"}
+{"account": "Sales", "amount": 259714, "business": "cafe", "day": "2025-10-20", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 80142, "business": "cafe", "day": "2025-10-23", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 81240, "business": "cafe", "day": "2025-10-24", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -51045, "business": "cafe", "day": "2025-10-24", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS 1110"}
+{"account": "Food and supplies", "amount": -52368, "business": "cafe", "day": "2025-10-25", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 8274"}
+{"account": "Meals", "amount": -12870, "business": "cafe", "day": "2025-10-25", "label": "Meals", "merchant": "FINCH DINER", "text": "TAP *FINCH DINER"}
+{"account": "Sales", "amount": 196974, "business": "cafe", "day": "2025-10-25", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 204875, "business": "cafe", "day": "2025-10-25", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -127896, "business": "cafe", "day": "2025-10-27", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "POS PURCHASE HILLTOP COFFEE ROASTERS #3654"}
+{"account": "Food and supplies", "amount": -49805, "business": "cafe", "day": "2025-10-29", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #8520"}
+{"account": "Food and supplies", "amount": -9985, "business": "cafe", "day": "2025-10-29", "label": "Food and supplies", "merchant": "CLOVER PRODUCE", "text": "TAP *CLOVER PRODUCE"}
+{"account": "Sales", "amount": 341981, "business": "cafe", "day": "2025-10-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -117150, "business": "cafe", "day": "2025-10-30", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Food and supplies", "amount": -111672, "business": "cafe", "day": "2025-10-31", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS PREAUTH"}
+{"account": "Sales", "amount": 98560, "business": "cafe", "day": "2025-11-02", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -26140, "business": "cafe", "day": "2025-11-02", "label": "Packaging", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Sales", "amount": 112322, "business": "cafe", "day": "2025-11-02", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -61933, "business": "cafe", "day": "2025-11-03", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "DAIRYFRESH DISTRIBUTION PREAUTH"}
+{"account": "Sales", "amount": 288092, "business": "cafe", "day": "2025-11-03", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 134514, "business": "cafe", "day": "2025-11-04", "label": "Phone and internet", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 278300, "business": "cafe", "day": "2025-11-04", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -34449, "business": "cafe", "day": "2025-11-05", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Software", "amount": -2900, "business": "cafe", "day": "2025-11-05", "label": "Software", "merchant": "PIXELDESK", "text": "PIXELDESK 9442"}
+{"account": "Packaging", "amount": -40549, "business": "cafe", "day": "2025-11-05", "label": "Packaging", "merchant": "PAPERCUP PACKAGING", "text": "POS PURCHASE PAPERCUP PACKAGING #6047"}
+{"account": "Owner draws", "amount": -8310, "business": "cafe", "day": "2025-11-05", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2372"}
+{"account": "Sales", "amount": 308036, "business": "cafe", "day": "2025-11-05", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -52436, "business": "cafe", "day": "2025-11-05", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "VISA DEBIT DAIRYFRESH DISTRIBUTION ****3882"}
+{"account": "Food and supplies", "amount": -136473, "business": "cafe", "day": "2025-11-06", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS PREAUTH"}
+{"account": "Repairs", "amount": -17968, "business": "cafe", "day": "2025-11-07", "label": "Repairs", "merchant": "BIGBOX HOME CENTRE", "text": "POS PURCHASE BIGBOX HOME CENTRE #3183"}
+{"account": "Meals", "amount": -3873, "business": "cafe", "day": "2025-11-08", "label": "Meals", "merchant": "FABLE DINER", "text": "TAP *FABLE DINER"}
+{"account": "Sales", "amount": 57301, "business": "cafe", "day": "2025-11-09", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 329386, "business": "cafe", "day": "2025-11-09", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-11-10", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #2237"}
+{"account": "Sales", "amount": 90101, "business": "cafe", "day": "2025-11-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 90656, "business": "cafe", "day": "2025-11-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -7987, "business": "cafe", "day": "2025-11-11", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5639"}
+{"account": null, "amount": -74738, "business": "cafe", "day": "2025-11-12", "label": "Subcontractors", "merchant": "E-TFR", "text": "E-TFR TO F SINGH"}
+{"account": "Food and supplies", "amount": -21008, "business": "cafe", "day": "2025-11-13", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 4509"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-11-13", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #4257"}
+{"account": "Repairs", "amount": -9542, "business": "cafe", "day": "2025-11-13", "label": "Repairs", "merchant": "HAVEN HARDWARE", "text": "TAP *HAVEN HARDWARE"}
+{"account": null, "amount": -107716, "business": "cafe", "day": "2025-11-14", "label": "Subcontractors", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Phone and internet", "amount": -9137, "business": "cafe", "day": "2025-11-14", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE 8211"}
+{"account": null, "amount": -110994, "business": "cafe", "day": "2025-11-14", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 753"}
+{"account": "Food and supplies", "amount": -58898, "business": "cafe", "day": "2025-11-14", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "DAIRYFRESH DISTRIBUTION PREAUTH"}
+{"account": "Sales", "amount": 54037, "business": "cafe", "day": "2025-11-14", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Utilities", "amount": -35236, "business": "cafe", "day": "2025-11-14", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "POS PURCHASE HARBOUR HYDRO #1674"}
+{"account": "Sales", "amount": 154425, "business": "cafe", "day": "2025-11-14", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -61960, "business": "cafe", "day": "2025-11-14", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "VISA DEBIT HILLTOP COFFEE ROASTERS ****4583"}
+{"account": "Food and supplies", "amount": -24308, "business": "cafe", "day": "2025-11-17", "label": "Food and supplies", "merchant": "FINCH PRODUCE", "text": "TAP *FINCH PRODUCE"}
+{"account": "Meals", "amount": -22679, "business": "cafe", "day": "2025-11-19", "label": "Meals", "merchant": "HOLLY DINER", "text": "TAP *HOLLY DINER"}
+{"account": "Food and supplies", "amount": -124669, "business": "cafe", "day": "2025-11-19", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "VISA DEBIT HILLTOP COFFEE ROASTERS ****5353"}
+{"account": "Owner draws", "amount": -8016, "business": "cafe", "day": "2025-11-20", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5730"}
+{"account": "Sales", "amount": 87366, "business": "cafe", "day": "2025-11-20", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -13062, "business": "cafe", "day": "2025-11-20", "label": "Food and supplies", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****2615"}
+{"account": "Repairs", "amount": -20697, "business": "cafe", "day": "2025-11-21", "label": "Repairs", "merchant": "JUNO HARDWARE", "text": "TAP *JUNO HARDWARE"}
+{"account": "Sales", "amount": 102249, "business": "cafe", "day": "2025-11-21", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -20477, "business": "cafe", "day": "2025-11-22", "label": "Food and supplies", "merchant": "LARK PRODUCE", "text": "TAP *LARK PRODUCE"}
+{"account": "Sales", "amount": 112302, "business": "cafe", "day": "2025-11-22", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 101158, "business": "cafe", "day": "2025-11-23", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Meals", "amount": -14388, "business": "cafe", "day": "2025-11-25", "label": "Meals", "merchant": "ASPEN DINER", "text": "TAP *ASPEN DINER"}
+{"account": "Food and supplies", "amount": -65784, "business": "cafe", "day": "2025-11-25", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "VISA DEBIT DAIRYFRESH DISTRIBUTION ****8245"}
+{"account": "Sales", "amount": 115041, "business": "cafe", "day": "2025-11-26", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -27595, "business": "cafe", "day": "2025-11-26", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 4509"}
+{"account": "Repairs", "amount": -4194, "business": "cafe", "day": "2025-11-26", "label": "Repairs", "merchant": "MEADOW HARDWARE", "text": "TAP *MEADOW HARDWARE"}
+{"account": "Sales", "amount": 261450, "business": "cafe", "day": "2025-11-26", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -103928, "business": "cafe", "day": "2025-11-27", "label": "Owner draws", "merchant": "E-TFR", "text": "E-TFR TO G TREMBLAY"}
+{"account": "Sales", "amount": 58811, "business": "cafe", "day": "2025-11-27", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -105185, "business": "cafe", "day": "2025-11-28", "label": "Meals", "merchant": "E-TFR", "text": "E-TFR TO G TREMBLAY"}
+{"account": "Sales", "amount": 152796, "business": "cafe", "day": "2025-11-28", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 185015, "business": "cafe", "day": "2025-11-29", "label": "Delivery", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 211771, "business": "cafe", "day": "2025-11-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -46916, "business": "cafe", "day": "2025-11-29", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****8210"}
+{"account": null, "amount": -135181, "business": "cafe", "day": "2025-12-01", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Sales", "amount": 158187, "business": "cafe", "day": "2025-12-02", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -121211, "business": "cafe", "day": "2025-12-03", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 864"}
+{"account": "Sales", "amount": 126117, "business": "cafe", "day": "2025-12-03", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 110586, "business": "cafe", "day": "2025-12-03", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -36230, "business": "cafe", "day": "2025-12-03", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****4740"}
+{"account": "Sales", "amount": 325964, "business": "cafe", "day": "2025-12-04", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Software", "amount": -2900, "business": "cafe", "day": "2025-12-04", "label": "Software", "merchant": "PIXELDESK", "text": "VISA DEBIT PIXELDESK ****5642"}
+{"account": "Sales", "amount": 79910, "business": "cafe", "day": "2025-12-05", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -27415, "business": "cafe", "day": "2025-12-05", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Packaging", "amount": -71297, "business": "cafe", "day": "2025-12-05", "label": "Packaging", "merchant": "PAPERCUP PACKAGING", "text": "PAPERCUP PACKAGING 9099"}
+{"account": "Sales", "amount": 84177, "business": "cafe", "day": "2025-12-05", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 132073, "business": "cafe", "day": "2025-12-05", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Owner draws", "amount": -6124, "business": "cafe", "day": "2025-12-05", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****1301"}
+{"account": "Sales", "amount": 175229, "business": "cafe", "day": "2025-12-07", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -21657, "business": "cafe", "day": "2025-12-07", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "VISA DEBIT DAIRYFRESH DISTRIBUTION ****6498"}
+{"account": "Food and supplies", "amount": -57959, "business": "cafe", "day": "2025-12-08", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #2782"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-12-09", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5435"}
+{"account": "Repairs", "amount": -39512, "business": "cafe", "day": "2025-12-09", "label": "Repairs", "merchant": "BIGBOX HOME CENTRE", "text": "VISA DEBIT BIGBOX HOME CENTRE ****3753"}
+{"account": "Sales", "amount": 37422, "business": "cafe", "day": "2025-12-10", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -21602, "business": "cafe", "day": "2025-12-10", "label": "Food and supplies", "merchant": "MEGAMART", "text": "MEGAMART PREAUTH"}
+{"account": "Sales", "amount": 55938, "business": "cafe", "day": "2025-12-10", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 42976, "business": "cafe", "day": "2025-12-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -88524, "business": "cafe", "day": "2025-12-12", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS PREAUTH"}
+{"account": "Food and supplies", "amount": -11046, "business": "cafe", "day": "2025-12-12", "label": "Food and supplies", "merchant": "MEGAMART", "text": "MEGAMART 5833"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-12-13", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 6265"}
+{"account": "Owner draws", "amount": -8574, "business": "cafe", "day": "2025-12-13", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 340281, "business": "cafe", "day": "2025-12-13", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -40245, "business": "cafe", "day": "2025-12-13", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "VISA DEBIT DAIRYFRESH DISTRIBUTION ****5598"}
+{"account": "Utilities", "amount": -34953, "business": "cafe", "day": "2025-12-13", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "VISA DEBIT HARBOUR HYDRO ****3867"}
+{"account": "Food and supplies", "amount": -6086, "business": "cafe", "day": "2025-12-14", "label": "Food and supplies", "merchant": "MEGAMART", "text": "MEGAMART PREAUTH"}
+{"account": "Sales", "amount": 76003, "business": "cafe", "day": "2025-12-14", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 100795, "business": "cafe", "day": "2025-12-14", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 131774, "business": "cafe", "day": "2025-12-15", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -3818, "business": "cafe", "day": "2025-12-15", "label": "Food and supplies", "merchant": "MEGAMART", "text": "MEGAMART 5517"}
+{"account": "Owner draws", "amount": -8006, "business": "cafe", "day": "2025-12-15", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****8182"}
+{"account": "Phone and internet", "amount": -9342, "business": "cafe", "day": "2025-12-16", "label": "Insurance", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE PREAUTH"}
+{"account": "Sales", "amount": 258203, "business": "cafe", "day": "2025-12-16", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 275498, "business": "cafe", "day": "2025-12-17", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 319583, "business": "cafe", "day": "2025-12-17", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -142344, "business": "cafe", "day": "2025-12-18", "label": "Subcontractors", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Sales", "amount": 170647, "business": "cafe", "day": "2025-12-18", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 112091, "business": "cafe", "day": "2025-12-19", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -7997, "business": "cafe", "day": "2025-12-19", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #3639"}
+{"account": "Food and supplies", "amount": -18395, "business": "cafe", "day": "2025-12-19", "label": "Food and supplies", "merchant": "NOVA PRODUCE", "text": "TAP *NOVA PRODUCE"}
+{"account": "Food and supplies", "amount": -55685, "business": "cafe", "day": "2025-12-19", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****7718"}
+{"account": "Sales", "amount": 56515, "business": "cafe", "day": "2025-12-20", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 272108, "business": "cafe", "day": "2025-12-21", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -38582, "business": "cafe", "day": "2025-12-21", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "VISA DEBIT HILLTOP COFFEE ROASTERS ****3195"}
+{"account": "Food and supplies", "amount": -56750, "business": "cafe", "day": "2025-12-23", "label": "Food and supplies", "merchant": "DAIRYFRESH DISTRIBUTION", "text": "POS PURCHASE DAIRYFRESH DISTRIBUTION #6383"}
+{"account": "Sales", "amount": 147154, "business": "cafe", "day": "2025-12-23", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -3604, "business": "cafe", "day": "2025-12-23", "label": "Food and supplies", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****7441"}
+{"account": "Sales", "amount": 75119, "business": "cafe", "day": "2025-12-25", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -123626, "business": "cafe", "day": "2025-12-25", "label": "Food and supplies", "merchant": "HILLTOP COFFEE ROASTERS", "text": "HILLTOP COFFEE ROASTERS 5324"}
+{"account": "Sales", "amount": 270714, "business": "cafe", "day": "2025-12-26", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -45051, "business": "cafe", "day": "2025-12-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #5510"}
+{"account": "Meals", "amount": -17861, "business": "cafe", "day": "2025-12-27", "label": "Meals", "merchant": "MAPLE DINER", "text": "TAP *MAPLE DINER"}
+{"account": "Sales", "amount": 141116, "business": "cafe", "day": "2025-12-27", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 312007, "business": "cafe", "day": "2025-12-27", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Food and supplies", "amount": -40504, "business": "cafe", "day": "2025-12-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****2447"}
+{"account": null, "amount": -48163, "business": "cafe", "day": "2025-12-28", "label": "Meals", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Food and supplies", "amount": -23592, "business": "cafe", "day": "2025-12-28", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #9525"}
+{"account": "Owner draws", "amount": -6868, "business": "cafe", "day": "2025-12-28", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Owner draws", "amount": -4156, "business": "cafe", "day": "2025-12-28", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 102025, "business": "cafe", "day": "2025-12-28", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 113072, "business": "cafe", "day": "2025-12-28", "label": "Utilities", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 150398, "business": "cafe", "day": "2025-12-28", "label": "Bank fees", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 139069, "business": "cafe", "day": "2025-12-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 349764, "business": "cafe", "day": "2025-12-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 186133, "business": "cafe", "day": "2025-12-30", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 30865, "business": "cafe", "day": "2025-12-31", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -15679, "business": "cafe", "day": "2025-12-31", "label": "Food and supplies", "merchant": "MEGAMART", "text": "POS PURCHASE MEGAMART #9925"}
+{"account": "Phone and internet", "amount": -9044, "business": "landscaping", "day": "2025-10-20", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE 7539"}
+{"account": "Sales", "amount": 37419, "business": "landscaping", "day": "2025-10-21", "label": "Sales", "merchant": "B ROSSI", "text": "E-TFR FROM B ROSSI"}
+{"account": "Sales", "amount": 105072, "business": "landscaping", "day": "2025-10-22", "label": "Sales", "merchant": "K EVANS", "text": "E-TFR FROM K EVANS"}
+{"account": null, "amount": -78232, "business": "landscaping", "day": "2025-10-23", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Equipment rental", "amount": -34276, "business": "landscaping", "day": "2025-10-23", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Materials", "amount": -268976, "business": "landscaping", "day": "2025-10-23", "label": "Materials", "merchant": "STONEWORKS SUPPLY", "text": "STONEWORKS SUPPLY 2073"}
+{"account": "Software", "amount": -2900, "business": "landscaping", "day": "2025-10-23", "label": "Software", "merchant": "PIXELDESK", "text": "VISA DEBIT PIXELDESK ****1383"}
+{"account": "Equipment rental", "amount": -45690, "business": "landscaping", "day": "2025-10-25", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": null, "amount": -65251, "business": "landscaping", "day": "2025-10-26", "label": "Meals", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Fuel", "amount": -11211, "business": "landscaping", "day": "2025-10-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9402"}
+{"account": "Materials", "amount": -142695, "business": "landscaping", "day": "2025-10-27", "label": "Materials", "merchant": "STONEWORKS SUPPLY", "text": "STONEWORKS SUPPLY 5995"}
+{"account": "Sales", "amount": 164861, "business": "landscaping", "day": "2025-10-28", "label": "Sales", "merchant": "R ADEYEMI", "text": "E-TFR FROM R ADEYEMI"}
+{"account": "Fuel", "amount": -5175, "business": "landscaping", "day": "2025-10-28", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 250802, "business": "landscaping", "day": "2025-10-29", "label": "Sales", "merchant": "N IBRAHIM", "text": "E-TFR FROM N IBRAHIM"}
+{"account": "Office supplies", "amount": -19000, "business": "landscaping", "day": "2025-10-29", "label": "Office supplies", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****7568"}
+{"account": "Materials", "amount": -92779, "business": "landscaping", "day": "2025-10-30", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7660"}
+{"account": "Fuel", "amount": -7771, "business": "landscaping", "day": "2025-10-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9771"}
+{"account": "Equipment rental", "amount": -40096, "business": "landscaping", "day": "2025-10-31", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****7252"}
+{"account": "Materials", "amount": -68921, "business": "landscaping", "day": "2025-11-01", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE PREAUTH"}
+{"account": null, "amount": -100702, "business": "landscaping", "day": "2025-11-01", "label": "Meals", "merchant": "E-TFR", "text": "E-TFR TO A PATEL"}
+{"account": "Materials", "amount": -182885, "business": "landscaping", "day": "2025-11-02", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****8539"}
+{"account": "Sales", "amount": 191376, "business": "landscaping", "day": "2025-11-03", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Fuel", "amount": -6951, "business": "landscaping", "day": "2025-11-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6049"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-11-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Sales", "amount": 100796, "business": "landscaping", "day": "2025-11-04", "label": "Sales", "merchant": "X NOVAK", "text": "E-TFR FROM X NOVAK"}
+{"account": "Materials", "amount": -39131, "business": "landscaping", "day": "2025-11-05", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE PREAUTH"}
+{"account": "Sales", "amount": 433934, "business": "landscaping", "day": "2025-11-05", "label": "Sales", "merchant": "MOBILE DEPOSIT", "text": "MOBILE DEPOSIT"}
+{"account": "Vehicle repairs", "amount": -89495, "business": "landscaping", "day": "2025-11-05", "label": "Vehicle repairs", "merchant": "TORQUE AUTO", "text": "TORQUE AUTO 4473"}
+{"account": "Sales", "amount": 76522, "business": "landscaping", "day": "2025-11-06", "label": "Sales", "merchant": "A QUINN", "text": "E-TFR FROM A QUINN"}
+{"account": "Sales", "amount": 435371, "business": "landscaping", "day": "2025-11-07", "label": "Sales", "merchant": "MOBILE DEPOSIT", "text": "MOBILE DEPOSIT"}
+{"account": "Materials", "amount": -192789, "business": "landscaping", "day": "2025-11-08", "label": "Materials", "merchant": "STONEWORKS SUPPLY", "text": "STONEWORKS SUPPLY PREAUTH"}
+{"account": "Meals", "amount": -17863, "business": "landscaping", "day": "2025-11-08", "label": "Meals", "merchant": "TULIP DINER", "text": "TAP *TULIP DINER"}
+{"account": "Materials", "amount": -30961, "business": "landscaping", "day": "2025-11-08", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****1933"}
+{"account": "Fuel", "amount": -8036, "business": "landscaping", "day": "2025-11-09", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Meals", "amount": -11407, "business": "landscaping", "day": "2025-11-09", "label": "Meals", "merchant": "FABLE DINER", "text": "TAP *FABLE DINER"}
+{"account": "Materials", "amount": -85670, "business": "landscaping", "day": "2025-11-11", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #7552"}
+{"account": "Materials", "amount": -23996, "business": "landscaping", "day": "2025-11-12", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE 8816"}
+{"account": "Fuel", "amount": -12455, "business": "landscaping", "day": "2025-11-13", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #2661"}
+{"account": "Meals", "amount": -22434, "business": "landscaping", "day": "2025-11-13", "label": "Meals", "merchant": "SAGE DINER", "text": "TAP *SAGE DINER"}
+{"account": "Materials", "amount": -72424, "business": "landscaping", "day": "2025-11-13", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "VISA DEBIT BIGBOX HOME CENTRE ****2410"}
+{"account": "Sales", "amount": 187773, "business": "landscaping", "day": "2025-11-14", "label": "Sales", "merchant": "L CHEN", "text": "E-TFR FROM L CHEN"}
+{"account": null, "amount": -5206, "business": "landscaping", "day": "2025-11-15", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Phone and internet", "amount": -9275, "business": "landscaping", "day": "2025-11-17", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE 1466"}
+{"account": "Utilities", "amount": -26771, "business": "landscaping", "day": "2025-11-17", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "HARBOUR HYDRO PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-11-17", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #4148"}
+{"account": "Small tools", "amount": -2180, "business": "landscaping", "day": "2025-11-18", "label": "Small tools", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE PREAUTH"}
+{"account": "Materials", "amount": -158981, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Materials", "amount": -42410, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "POS PURCHASE BIGBOX HOME CENTRE #1986"}
+{"account": "Materials", "amount": -22936, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "POS PURCHASE BIGBOX HOME CENTRE #9046"}
+{"account": "Fuel", "amount": -13579, "business": "landscaping", "day": "2025-11-18", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Small tools", "amount": -12577, "business": "landscaping", "day": "2025-11-18", "label": "Small tools", "merchant": "HARBOR HARDWARE", "text": "TAP *HARBOR HARDWARE"}
+{"account": "Materials", "amount": -31651, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****6558"}
+{"account": "Fuel", "amount": -8002, "business": "landscaping", "day": "2025-11-19", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6738"}
+{"account": "Sales", "amount": 171956, "business": "landscaping", "day": "2025-11-20", "label": "Sales", "merchant": "D TANAKA", "text": "E-TFR FROM D TANAKA"}
+{"account": "Small tools", "amount": -14956, "business": "landscaping", "day": "2025-11-21", "label": "Small tools", "merchant": "HOLLY HARDWARE", "text": "TAP *HOLLY HARDWARE"}
+{"account": "Fuel", "amount": -4652, "business": "landscaping", "day": "2025-11-21", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****5210"}
+{"account": "Software", "amount": -2900, "business": "landscaping", "day": "2025-11-24", "label": "Software", "merchant": "PIXELDESK", "text": "PIXELDESK PREAUTH"}
+{"account": "Meals", "amount": -5696, "business": "landscaping", "day": "2025-11-24", "label": "Meals", "merchant": "WREN DINER", "text": "TAP *WREN DINER"}
+{"account": "Fuel", "amount": -9976, "business": "landscaping", "day": "2025-11-25", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5878"}
+{"account": "Small tools", "amount": -6855, "business": "landscaping", "day": "2025-11-25", "label": "Small tools", "merchant": "BIGBOX HOME CENTRE", "text": "VISA DEBIT BIGBOX HOME CENTRE ****9220"}
+{"account": "Sales", "amount": 180094, "business": "landscaping", "day": "2025-11-26", "label": "Sales", "merchant": "M DUBOIS", "text": "E-TFR FROM M DUBOIS"}
+{"account": "Fuel", "amount": -11666, "business": "landscaping", "day": "2025-11-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Fuel", "amount": -9331, "business": "landscaping", "day": "2025-11-28", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8140"}
+{"account": "Fuel", "amount": -7457, "business": "landscaping", "day": "2025-11-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7036"}
+{"account": "Materials", "amount": -180179, "business": "landscaping", "day": "2025-12-01", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #8236"}
+{"account": "Office supplies", "amount": -16519, "business": "landscaping", "day": "2025-12-01", "label": "Office supplies", "merchant": "CORAL PRINT", "text": "TAP *CORAL PRINT"}
+{"account": "Office supplies", "amount": -18699, "business": "landscaping", "day": "2025-12-01", "label": "Office supplies", "merchant": "HARBOR PRINT", "text": "TAP *HARBOR PRINT"}
+{"account": "Fuel", "amount": -6147, "business": "landscaping", "day": "2025-12-01", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****2031"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-12-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 4569"}
+{"account": "Small tools", "amount": -6718, "business": "landscaping", "day": "2025-12-02", "label": "Small tools", "merchant": "BIGBOX HOME CENTRE", "text": "VISA DEBIT BIGBOX HOME CENTRE ****1525"}
+{"account": "Equipment rental", "amount": -35730, "business": "landscaping", "day": "2025-12-03", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Materials", "amount": -293978, "business": "landscaping", "day": "2025-12-03", "label": "Materials", "merchant": "STONEWORKS SUPPLY", "text": "VISA DEBIT STONEWORKS SUPPLY ****5104"}
+{"account": "Fuel", "amount": -6982, "business": "landscaping", "day": "2025-12-05", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 4518"}
+{"account": "Materials", "amount": -24059, "business": "landscaping", "day": "2025-12-06", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "POS PURCHASE BIGBOX HOME CENTRE #1152"}
+{"account": "Meals", "amount": -21349, "business": "landscaping", "day": "2025-12-06", "label": "Meals", "merchant": "MEGAMART", "text": "POS PURCHASE MEGAMART #9648"}
+{"account": "Fuel", "amount": -7249, "business": "landscaping", "day": "2025-12-06", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8728"}
+{"account": "Office supplies", "amount": -22028, "business": "landscaping", "day": "2025-12-08", "label": "Office supplies", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****1450"}
+{"account": null, "amount": -115346, "business": "landscaping", "day": "2025-12-10", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 727"}
+{"account": "Meals", "amount": -3517, "business": "landscaping", "day": "2025-12-11", "label": "Meals", "merchant": "LARK DINER", "text": "TAP *LARK DINER"}
+{"account": "Small tools", "amount": -22292, "business": "landscaping", "day": "2025-12-12", "label": "Small tools", "merchant": "QUILL HARDWARE", "text": "TAP *QUILL HARDWARE"}
+{"account": "Sales", "amount": 118443, "business": "landscaping", "day": "2025-12-13", "label": "Sales", "merchant": "W MBEKI", "text": "E-TFR FROM W MBEKI"}
+{"account": "Office supplies", "amount": -3773, "business": "landscaping", "day": "2025-12-13", "label": "Office supplies", "merchant": "HAVEN PRINT", "text": "TAP *HAVEN PRINT"}
+{"account": "Materials", "amount": -70580, "business": "landscaping", "day": "2025-12-13", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****3284"}
+{"account": "Utilities", "amount": -17021, "business": "landscaping", "day": "2025-12-16", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "HARBOUR HYDRO PREAUTH"}
+{"account": null, "amount": -33913, "business": "landscaping", "day": "2025-12-17", "label": "Meals", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Phone and internet", "amount": -9375, "business": "landscaping", "day": "2025-12-17", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE PREAUTH"}
+{"account": "Meals", "amount": -16532, "business": "landscaping", "day": "2025-12-17", "label": "Meals", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****4935"}
+{"account": "Fuel", "amount": -13058, "business": "landscaping", "day": "2025-12-18", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Small tools", "amount": -4708, "business": "landscaping", "day": "2025-12-18", "label": "Small tools", "merchant": "BIRCH HARDWARE", "text": "TAP *BIRCH HARDWARE"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-12-18", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****5954"}
+{"account": "Materials", "amount": -52333, "business": "landscaping", "day": "2025-12-20", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 6009"}
+{"account": null, "amount": -35101, "business": "landscaping", "day": "2025-12-23", "label": "Subcontractors", "merchant": "E-TFR", "text": "E-TFR TO H KIM"}
+{"account": "Sales", "amount": 394450, "business": "landscaping", "day": "2025-12-23", "label": "Sales", "merchant": "MOBILE DEPOSIT", "text": "MOBILE DEPOSIT"}
+{"account": null, "amount": -19876, "business": "landscaping", "day": "2025-12-25", "label": "Subcontractors", "merchant": "E-TFR", "text": "E-TFR TO E COHEN"}
+{"account": "Software", "amount": -2900, "business": "landscaping", "day": "2025-12-25", "label": "Software", "merchant": "PIXELDESK", "text": "PIXELDESK 6731"}
+{"account": "Materials", "amount": -118240, "business": "landscaping", "day": "2025-12-25", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #9245"}
+{"account": "Fuel", "amount": -6230, "business": "landscaping", "day": "2025-12-25", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4243"}
+{"account": "Materials", "amount": -65361, "business": "landscaping", "day": "2025-12-26", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE PREAUTH"}
+{"account": "Materials", "amount": -102544, "business": "landscaping", "day": "2025-12-26", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7857"}
+{"account": "Fuel", "amount": -6114, "business": "landscaping", "day": "2025-12-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3344"}
+{"account": "Office supplies", "amount": -10543, "business": "landscaping", "day": "2025-12-27", "label": "Office supplies", "merchant": "LARK PRINT", "text": "TAP *LARK PRINT"}
+{"account": null, "amount": -53740, "business": "landscaping", "day": "2025-12-28", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 720"}
+{"account": "Sales", "amount": 70642, "business": "landscaping", "day": "2025-12-28", "label": "Sales", "merchant": "M DUBOIS", "text": "E-TFR FROM M DUBOIS"}
+{"account": "Sales", "amount": 84594, "business": "landscaping", "day": "2025-12-28", "label": "Sales", "merchant": "V LAM", "text": "E-TFR FROM V LAM"}
+{"account": "Small tools", "amount": -5483, "business": "landscaping", "day": "2025-12-28", "label": "Small tools", "merchant": "OAK HARDWARE", "text": "TAP *OAK HARDWARE"}
+{"account": "Small tools", "amount": -21856, "business": "landscaping", "day": "2025-12-28", "label": "Small tools", "merchant": "QUILL HARDWARE", "text": "TAP *QUILL HARDWARE"}
+{"account": null, "amount": -148996, "business": "landscaping", "day": "2025-12-29", "label": "Meals", "merchant": "E-TFR", "text": "E-TFR TO B NGUYEN"}
+{"account": "Fuel", "amount": -11682, "business": "landscaping", "day": "2025-12-29", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #3366"}
+{"account": "Materials", "amount": -66906, "business": "landscaping", "day": "2025-12-29", "label": "Materials", "merchant": "BIGBOX HOME CENTRE", "text": "VISA DEBIT BIGBOX HOME CENTRE ****6945"}
+{"account": null, "amount": -125367, "business": "landscaping", "day": "2025-12-30", "label": "Meals", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Sales", "amount": 164922, "business": "landscaping", "day": "2025-12-30", "label": "Sales", "merchant": "M DUBOIS", "text": "E-TFR FROM M DUBOIS"}
+{"account": "Office supplies", "amount": -14391, "business": "landscaping", "day": "2025-12-30", "label": "Office supplies", "merchant": "ASPEN PRINT", "text": "TAP *ASPEN PRINT"}
+{"account": "Sales", "amount": 46359, "business": "landscaping", "day": "2025-12-31", "label": "Sales", "merchant": "B ROSSI", "text": "E-TFR FROM B ROSSI"}
+{"account": "Meals", "amount": -15982, "business": "landscaping", "day": "2025-12-31", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": "Materials", "amount": -50648, "business": "landscaping", "day": "2025-12-31", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****7831"}
+{"account": "Sales", "amount": 173551, "business": "physio", "day": "2025-10-24", "label": "Sales", "merchant": "M DUBOIS", "text": "E-TFR FROM M DUBOIS"}
+{"account": "Sales", "amount": 157530, "business": "physio", "day": "2025-10-24", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 68425, "business": "physio", "day": "2025-10-25", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-10-25", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5850"}
+{"account": "Sales", "amount": 41318, "business": "physio", "day": "2025-10-26", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 168056, "business": "physio", "day": "2025-10-26", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-10-26", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****8681"}
+{"account": "Clinic supplies", "amount": -84279, "business": "physio", "day": "2025-10-26", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "VISA DEBIT PHYSIOSOURCE ****6441"}
+{"account": "Travel", "amount": -10018, "business": "physio", "day": "2025-10-27", "label": "Travel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4229"}
+{"account": "Sales", "amount": 61446, "business": "physio", "day": "2025-10-27", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 37774, "business": "physio", "day": "2025-10-28", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 8300, "business": "physio", "day": "2025-10-29", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Meals", "amount": -9276, "business": "physio", "day": "2025-10-29", "label": "Meals", "merchant": "IVY DINER", "text": "TAP *IVY DINER"}
+{"account": "Meals", "amount": -18624, "business": "physio", "day": "2025-10-29", "label": "Meals", "merchant": "ORCHID DINER", "text": "TAP *ORCHID DINER"}
+{"account": "Sales", "amount": 139095, "business": "physio", "day": "2025-10-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -131168, "business": "physio", "day": "2025-10-30", "label": "Meals", "merchant": "CHQ", "text": "CHQ 245"}
+{"account": "Sales", "amount": 22830, "business": "physio", "day": "2025-10-30", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 148400, "business": "physio", "day": "2025-10-30", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Clinic supplies", "amount": -10654, "business": "physio", "day": "2025-11-01", "label": "Clinic supplies", "merchant": "QUILL MEDICAL", "text": "TAP *QUILL MEDICAL"}
+{"account": "Sales", "amount": 179435, "business": "physio", "day": "2025-11-01", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 57819, "business": "physio", "day": "2025-11-03", "label": "Sales", "merchant": "Z PARK", "text": "E-TFR FROM Z PARK"}
+{"account": "Meals", "amount": -15580, "business": "physio", "day": "2025-11-04", "label": "Meals", "merchant": "SAGE DINER", "text": "TAP *SAGE DINER"}
+{"account": "Sales", "amount": 92799, "business": "physio", "day": "2025-11-04", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 17026, "business": "physio", "day": "2025-11-05", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Travel", "amount": -9162, "business": "physio", "day": "2025-11-05", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 4913"}
+{"account": "Software", "amount": -14900, "business": "physio", "day": "2025-11-06", "label": "Software", "merchant": "CLINICBOOK", "text": "POS PURCHASE CLINICBOOK #9618"}
+{"account": "Clinic supplies", "amount": -1705, "business": "physio", "day": "2025-11-06", "label": "Clinic supplies", "merchant": "BIRCH MEDICAL", "text": "TAP *BIRCH MEDICAL"}
+{"account": "Sales", "amount": 130700, "business": "physio", "day": "2025-11-06", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -146365, "business": "physio", "day": "2025-11-07", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 783"}
+{"account": "Sales", "amount": 87019, "business": "physio", "day": "2025-11-07", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 38734, "business": "physio", "day": "2025-11-07", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 56813, "business": "physio", "day": "2025-11-07", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 121892, "business": "physio", "day": "2025-11-07", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 78643, "business": "physio", "day": "2025-11-08", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 248912, "business": "physio", "day": "2025-11-09", "label": "Sales", "merchant": "M DUBOIS", "text": "E-TFR FROM M DUBOIS"}
+{"account": "Office supplies", "amount": -19326, "business": "physio", "day": "2025-11-09", "label": "Office supplies", "merchant": "DUNE PRINT", "text": "TAP *DUNE PRINT"}
+{"account": "Sales", "amount": 18823, "business": "physio", "day": "2025-11-11", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Clinic supplies", "amount": -39438, "business": "physio", "day": "2025-11-11", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "VISA DEBIT PHYSIOSOURCE ****1831"}
+{"account": "Travel", "amount": -8749, "business": "physio", "day": "2025-11-11", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4609"}
+{"account": "Phone and internet", "amount": -9472, "business": "physio", "day": "2025-11-12", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "BRIGHTLINE MOBILE 9222"}
+{"account": "Utilities", "amount": -41451, "business": "physio", "day": "2025-11-12", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "POS PURCHASE HARBOUR HYDRO #6860"}
+{"account": "Sales", "amount": 130219, "business": "physio", "day": "2025-11-12", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Office supplies", "amount": -19981, "business": "physio", "day": "2025-11-13", "label": "Office supplies", "merchant": "IVY PRINT", "text": "TAP *IVY PRINT"}
+{"account": "Sales", "amount": 35536, "business": "physio", "day": "2025-11-13", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 19684, "business": "physio", "day": "2025-11-14", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 40890, "business": "physio", "day": "2025-11-14", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": null, "amount": -51355, "business": "physio", "day": "2025-11-15", "label": "Subcontractors", "merchant": "E-TFR", "text": "E-TFR TO E COHEN"}
+{"account": "Software", "amount": -2900, "business": "physio", "day": "2025-11-15", "label": "Software", "merchant": "PIXELDESK", "text": "PIXELDESK 3227"}
+{"account": "Sales", "amount": 104457, "business": "physio", "day": "2025-11-15", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 115881, "business": "physio", "day": "2025-11-15", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 128186, "business": "physio", "day": "2025-11-15", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 152835, "business": "physio", "day": "2025-11-16", "label": "Sales", "merchant": "V LAM", "text": "E-TFR FROM V LAM"}
+{"account": "Sales", "amount": 46445, "business": "physio", "day": "2025-11-16", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 44125, "business": "physio", "day": "2025-11-17", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 76448, "business": "physio", "day": "2025-11-17", "label": "Travel", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": null, "amount": -83170, "business": "physio", "day": "2025-11-18", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Sales", "amount": 19296, "business": "physio", "day": "2025-11-18", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 59989, "business": "physio", "day": "2025-11-18", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 69025, "business": "physio", "day": "2025-11-18", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Office supplies", "amount": -16505, "business": "physio", "day": "2025-11-18", "label": "Office supplies", "merchant": "MEGAMART", "text": "VISA DEBIT MEGAMART ****8143"}
+{"account": null, "amount": -55470, "business": "physio", "day": "2025-11-19", "label": "Owner draws", "merchant": "ATM", "text": "ATM WITHDRAWAL"}
+{"account": "Sales", "amount": 132145, "business": "physio", "day": "2025-11-20", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Training", "amount": -74366, "business": "physio", "day": "2025-11-22", "label": "Training", "merchant": "MOVEWELL SEMINARS", "text": "MOVEWELL SEMINARS PREAUTH"}
+{"account": "Office supplies", "amount": -23578, "business": "physio", "day": "2025-11-22", "label": "Office supplies", "merchant": "NOVA PRINT", "text": "TAP *NOVA PRINT"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-11-23", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #2500"}
+{"account": "Sales", "amount": 10359, "business": "physio", "day": "2025-11-24", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-11-25", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 9660"}
+{"account": "Sales", "amount": 49543, "business": "physio", "day": "2025-11-25", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Clinic supplies", "amount": -102820, "business": "physio", "day": "2025-11-25", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "VISA DEBIT PHYSIOSOURCE ****7715"}
+{"account": "Sales", "amount": 38013, "business": "physio", "day": "2025-11-26", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 84219, "business": "physio", "day": "2025-11-26", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 60338, "business": "physio", "day": "2025-11-27", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Clinic supplies", "amount": -83684, "business": "physio", "day": "2025-11-27", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "PHYSIOSOURCE PREAUTH"}
+{"account": "Laundry", "amount": -15965, "business": "physio", "day": "2025-11-27", "label": "Laundry", "merchant": "LINENWORKS", "text": "POS PURCHASE LINENWORKS #6891"}
+{"account": "Office supplies", "amount": -21360, "business": "physio", "day": "2025-11-28", "label": "Office supplies", "merchant": "LINDEN PRINT", "text": "TAP *LINDEN PRINT"}
+{"account": "Laundry", "amount": -14370, "business": "physio", "day": "2025-11-28", "label": "Laundry", "merchant": "LINENWORKS", "text": "VISA DEBIT LINENWORKS ****5496"}
+{"account": "Sales", "amount": 206747, "business": "physio", "day": "2025-11-29", "label": "Sales", "merchant": "D TANAKA", "text": "E-TFR FROM D TANAKA"}
+{"account": "Sales", "amount": 135446, "business": "physio", "day": "2025-11-30", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 57651, "business": "physio", "day": "2025-12-01", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 10458, "business": "physio", "day": "2025-12-01", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 40851, "business": "physio", "day": "2025-12-02", "label": "Sales", "merchant": "N IBRAHIM", "text": "E-TFR FROM N IBRAHIM"}
+{"account": "Sales", "amount": 106830, "business": "physio", "day": "2025-12-02", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Office supplies", "amount": -26165, "business": "physio", "day": "2025-12-03", "label": "Office supplies", "merchant": "BIGBOX HOME CENTRE", "text": "BIGBOX HOME CENTRE PREAUTH"}
+{"account": "Sales", "amount": 63242, "business": "physio", "day": "2025-12-03", "label": "Sales", "merchant": "X NOVAK", "text": "E-TFR FROM X NOVAK"}
+{"account": "Sales", "amount": 35133, "business": "physio", "day": "2025-12-03", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Software", "amount": -14900, "business": "physio", "day": "2025-12-06", "label": "Software", "merchant": "CLINICBOOK", "text": "CLINICBOOK PREAUTH"}
+{"account": null, "amount": -142955, "business": "physio", "day": "2025-12-07", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 194"}
+{"account": "Sales", "amount": 40765, "business": "physio", "day": "2025-12-07", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Clinic supplies", "amount": -30978, "business": "physio", "day": "2025-12-07", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "PHYSIOSOURCE 2870"}
+{"account": "Clinic supplies", "amount": -80375, "business": "physio", "day": "2025-12-07", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "POS PURCHASE PHYSIOSOURCE #8153"}
+{"account": "Sales", "amount": 46089, "business": "physio", "day": "2025-12-09", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Meals", "amount": -12204, "business": "physio", "day": "2025-12-09", "label": "Meals", "merchant": "KESTREL DINER", "text": "TAP *KESTREL DINER"}
+{"account": "Sales", "amount": 56164, "business": "physio", "day": "2025-12-09", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 84911, "business": "physio", "day": "2025-12-09", "label": "Phone and internet", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 72837, "business": "physio", "day": "2025-12-10", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Phone and internet", "amount": -8521, "business": "physio", "day": "2025-12-10", "label": "Phone and internet", "merchant": "BRIGHTLINE MOBILE", "text": "POS PURCHASE BRIGHTLINE MOBILE #9183"}
+{"account": "Sales", "amount": 61761, "business": "physio", "day": "2025-12-10", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Meals", "amount": -2611, "business": "physio", "day": "2025-12-11", "label": "Meals", "merchant": "FABLE DINER", "text": "TAP *FABLE DINER"}
+{"account": "Sales", "amount": 174784, "business": "physio", "day": "2025-12-11", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 12364, "business": "physio", "day": "2025-12-12", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 28140, "business": "physio", "day": "2025-12-12", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 14363, "business": "physio", "day": "2025-12-14", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 65888, "business": "physio", "day": "2025-12-14", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 165765, "business": "physio", "day": "2025-12-14", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Software", "amount": -2900, "business": "physio", "day": "2025-12-14", "label": "Software", "merchant": "PIXELDESK", "text": "VISA DEBIT PIXELDESK ****1797"}
+{"account": "Utilities", "amount": -15809, "business": "physio", "day": "2025-12-15", "label": "Utilities", "merchant": "HARBOUR HYDRO", "text": "POS PURCHASE HARBOUR HYDRO #1717"}
+{"account": "Clinic supplies", "amount": -8748, "business": "physio", "day": "2025-12-16", "label": "Utilities", "merchant": "CORAL MEDICAL", "text": "TAP *CORAL MEDICAL"}
+{"account": null, "amount": -28318, "business": "physio", "day": "2025-12-17", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 253"}
+{"account": "Sales", "amount": 46698, "business": "physio", "day": "2025-12-18", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Clinic supplies", "amount": -24130, "business": "physio", "day": "2025-12-19", "label": "Clinic supplies", "merchant": "IVY MEDICAL", "text": "TAP *IVY MEDICAL"}
+{"account": "Office supplies", "amount": -16040, "business": "physio", "day": "2025-12-20", "label": "Office supplies", "merchant": "MEGAMART", "text": "MEGAMART PREAUTH"}
+{"account": "Laundry", "amount": -13715, "business": "physio", "day": "2025-12-20", "label": "Laundry", "merchant": "LINENWORKS", "text": "VISA DEBIT LINENWORKS ****5683"}
+{"account": null, "amount": -28959, "business": "physio", "day": "2025-12-21", "label": "Meals", "merchant": "E-TFR", "text": "E-TFR TO H KIM"}
+{"account": "Sales", "amount": 87495, "business": "physio", "day": "2025-12-22", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 82388, "business": "physio", "day": "2025-12-23", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 36783, "business": "physio", "day": "2025-12-24", "label": "Sales", "merchant": "S FARAH", "text": "E-TFR FROM S FARAH"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-12-24", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5215"}
+{"account": "Laundry", "amount": -12545, "business": "physio", "day": "2025-12-24", "label": "Laundry", "merchant": "LINENWORKS", "text": "POS PURCHASE LINENWORKS #2167"}
+{"account": "Clinic supplies", "amount": -94136, "business": "physio", "day": "2025-12-24", "label": "Clinic supplies", "merchant": "PHYSIOSOURCE", "text": "POS PURCHASE PHYSIOSOURCE #7861"}
+{"account": "Sales", "amount": 139347, "business": "physio", "day": "2025-12-24", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-12-26", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 9240"}
+{"account": "Sales", "amount": 76067, "business": "physio", "day": "2025-12-26", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Meals", "amount": -2409, "business": "physio", "day": "2025-12-26", "label": "Meals", "merchant": "SAGE DINER", "text": "TAP *SAGE DINER"}
+{"account": "Sales", "amount": 61704, "business": "physio", "day": "2025-12-26", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 176017, "business": "physio", "day": "2025-12-28", "label": "Sales", "merchant": "D TANAKA", "text": "E-TFR FROM D TANAKA"}
+{"account": "Sales", "amount": 86585, "business": "physio", "day": "2025-12-28", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 107280, "business": "physio", "day": "2025-12-29", "label": "Sales", "merchant": "J BOUCHARD", "text": "E-TFR FROM J BOUCHARD"}
+{"account": "Meals", "amount": -16880, "business": "physio", "day": "2025-12-29", "label": "Meals", "merchant": "FABLE DINER", "text": "TAP *FABLE DINER"}
+{"account": "Sales", "amount": 110808, "business": "physio", "day": "2025-12-29", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 19658, "business": "physio", "day": "2025-12-30", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 22851, "business": "physio", "day": "2025-12-30", "label": "Sales", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Sales", "amount": 156681, "business": "physio", "day": "2025-12-31", "label": "Sales", "merchant": "D TANAKA", "text": "E-TFR FROM D TANAKA"}
+{"account": "Sales", "amount": 83143, "business": "physio", "day": "2025-12-31", "label": "Clinic supplies", "merchant": "INSUREPAY CLAIMS", "text": "INSUREPAY CLAIMS"}
+{"account": "Clinic supplies", "amount": -22989, "business": "physio", "day": "2025-12-31", "label": "Clinic supplies", "merchant": "WREN MEDICAL", "text": "TAP *WREN MEDICAL"}
+{"account": "Sales", "amount": 57216, "business": "physio", "day": "2025-12-31", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}
+{"account": "Sales", "amount": 66397, "business": "physio", "day": "2025-12-31", "label": "Sales", "merchant": "TAPPAY PAYOUT", "text": "TAPPAY PAYOUT"}

@@ -1,0 +1,509 @@
+{"account": "Delivery", "amount": -7937, "business": "cafe", "day": "2025-01-03", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Food and supplies", "amount": -52958, "business": "cafe", "day": "2025-01-03", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****8597"}
+{"account": null, "amount": -6039, "business": "cafe", "day": "2025-01-04", "label": "Meals", "merchant": "CHQ", "text": "CHQ 178"}
+{"account": "Delivery", "amount": -7739, "business": "cafe", "day": "2025-01-04", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5277"}
+{"account": "Sales", "amount": 40829, "business": "cafe", "day": "2025-01-05", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 88389, "business": "cafe", "day": "2025-01-07", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -7815, "business": "cafe", "day": "2025-01-09", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-01-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****5237"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-01-14", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Delivery", "amount": -8599, "business": "cafe", "day": "2025-01-15", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #1474"}
+{"account": "Food and supplies", "amount": -21454, "business": "cafe", "day": "2025-01-16", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Delivery", "amount": -7063, "business": "cafe", "day": "2025-01-16", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6510"}
+{"account": "Delivery", "amount": -4595, "business": "cafe", "day": "2025-01-17", "label": "Repairs", "merchant": "QUIKFUEL", "text": "QUIKFUEL 1823"}
+{"account": "Delivery", "amount": -7998, "business": "cafe", "day": "2025-01-20", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****1956"}
+{"account": null, "amount": -5796, "business": "cafe", "day": "2025-01-26", "label": "Meals", "merchant": "CHQ", "text": "CHQ 979"}
+{"account": "Delivery", "amount": -5157, "business": "cafe", "day": "2025-01-28", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****2269"}
+{"account": "Delivery", "amount": -5305, "business": "cafe", "day": "2025-01-29", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #6256"}
+{"account": "Food and supplies", "amount": -45910, "business": "cafe", "day": "2025-01-30", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****3178"}
+{"account": "Food and supplies", "amount": -28442, "business": "cafe", "day": "2025-01-31", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 5418"}
+{"account": "Meals", "amount": -23734, "business": "cafe", "day": "2025-02-11", "label": "Meals", "merchant": "OAK DINER", "text": "TAP *OAK DINER"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-02-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #3491"}
+{"account": "Delivery", "amount": -8404, "business": "cafe", "day": "2025-02-12", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Food and supplies", "amount": -52521, "business": "cafe", "day": "2025-02-13", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 8505"}
+{"account": "Sales", "amount": 142656, "business": "cafe", "day": "2025-02-14", "label": "Bank fees", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-02-14", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #1787"}
+{"account": "Sales", "amount": 37160, "business": "cafe", "day": "2025-02-18", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 66800, "business": "cafe", "day": "2025-02-19", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Meals", "amount": -10394, "business": "cafe", "day": "2025-02-20", "label": "Meals", "merchant": "CLOVER DINER", "text": "TAP *CLOVER DINER"}
+{"account": "Food and supplies", "amount": -28431, "business": "cafe", "day": "2025-02-21", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Food and supplies", "amount": -42025, "business": "cafe", "day": "2025-02-22", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Sales", "amount": 26590, "business": "cafe", "day": "2025-02-25", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -7750, "business": "cafe", "day": "2025-02-25", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Delivery", "amount": -7249, "business": "cafe", "day": "2025-02-27", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****9562"}
+{"account": "Meals", "amount": -7423, "business": "cafe", "day": "2025-03-01", "label": "Meals", "merchant": "DUNE DINER", "text": "TAP *DUNE DINER"}
+{"account": "Sales", "amount": 148328, "business": "cafe", "day": "2025-03-09", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -55732, "business": "cafe", "day": "2025-03-09", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****9394"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-03-11", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #2386"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-03-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #9080"}
+{"account": null, "amount": -71983, "business": "cafe", "day": "2025-03-19", "label": "Meals", "merchant": "CHQ", "text": "CHQ 198"}
+{"account": "Sales", "amount": 65187, "business": "cafe", "day": "2025-03-21", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Meals", "amount": -18587, "business": "cafe", "day": "2025-03-21", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": "Food and supplies", "amount": -18076, "business": "cafe", "day": "2025-03-23", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 3822"}
+{"account": null, "amount": -65730, "business": "cafe", "day": "2025-03-30", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 905"}
+{"account": "Delivery", "amount": -6128, "business": "cafe", "day": "2025-03-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4142"}
+{"account": "Delivery", "amount": -4277, "business": "cafe", "day": "2025-04-02", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3445"}
+{"account": "Sales", "amount": 83082, "business": "cafe", "day": "2025-04-04", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -14318, "business": "cafe", "day": "2025-04-05", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Delivery", "amount": -8350, "business": "cafe", "day": "2025-04-05", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6144"}
+{"account": "Food and supplies", "amount": -52169, "business": "cafe", "day": "2025-04-09", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****4852"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-04-10", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-04-12", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 4752"}
+{"account": "Delivery", "amount": -8280, "business": "cafe", "day": "2025-04-14", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #6604"}
+{"account": "Delivery", "amount": -6569, "business": "cafe", "day": "2025-04-18", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8424"}
+{"account": "Delivery", "amount": -5866, "business": "cafe", "day": "2025-04-22", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4039"}
+{"account": null, "amount": -112656, "business": "cafe", "day": "2025-04-23", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 911"}
+{"account": "Sales", "amount": 29946, "business": "cafe", "day": "2025-04-23", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 70444, "business": "cafe", "day": "2025-04-23", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Meals", "amount": -22771, "business": "cafe", "day": "2025-04-24", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": "Sales", "amount": 62529, "business": "cafe", "day": "2025-04-25", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 53685, "business": "cafe", "day": "2025-04-26", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 136992, "business": "cafe", "day": "2025-04-29", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 95509, "business": "cafe", "day": "2025-04-30", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -37366, "business": "cafe", "day": "2025-05-02", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Sales", "amount": 30290, "business": "cafe", "day": "2025-05-04", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -21066, "business": "cafe", "day": "2025-05-10", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-05-11", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 8456"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-05-11", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Food and supplies", "amount": -56628, "business": "cafe", "day": "2025-05-14", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #7857"}
+{"account": "Sales", "amount": 56607, "business": "cafe", "day": "2025-05-15", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -5190, "business": "cafe", "day": "2025-05-15", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5176"}
+{"account": "Food and supplies", "amount": -7041, "business": "cafe", "day": "2025-05-16", "label": "Food and supplies", "merchant": "HOLLY PRODUCE", "text": "TAP *HOLLY PRODUCE"}
+{"account": "Food and supplies", "amount": -46297, "business": "cafe", "day": "2025-05-19", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #3024"}
+{"account": "Repairs", "amount": -3465, "business": "cafe", "day": "2025-05-19", "label": "Repairs", "merchant": "BIRCH HARDWARE", "text": "TAP *BIRCH HARDWARE"}
+{"account": null, "amount": -80566, "business": "cafe", "day": "2025-05-20", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 661"}
+{"account": "Sales", "amount": 41614, "business": "cafe", "day": "2025-05-21", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 122764, "business": "cafe", "day": "2025-05-23", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 122663, "business": "cafe", "day": "2025-05-28", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": null, "amount": -52177, "business": "cafe", "day": "2025-05-30", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 551"}
+{"account": "Delivery", "amount": -7958, "business": "cafe", "day": "2025-05-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #1228"}
+{"account": "Sales", "amount": 146127, "business": "cafe", "day": "2025-06-01", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 121476, "business": "cafe", "day": "2025-06-03", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -4644, "business": "cafe", "day": "2025-06-03", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": null, "amount": -142492, "business": "cafe", "day": "2025-06-04", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 959"}
+{"account": null, "amount": -84883, "business": "cafe", "day": "2025-06-04", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 965"}
+{"account": "Delivery", "amount": -7894, "business": "cafe", "day": "2025-06-04", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4337"}
+{"account": "Delivery", "amount": -4474, "business": "cafe", "day": "2025-06-09", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7832"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-06-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Delivery", "amount": -4397, "business": "cafe", "day": "2025-06-12", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8396"}
+{"account": "Delivery", "amount": -5995, "business": "cafe", "day": "2025-06-12", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3883"}
+{"account": "Sales", "amount": 124201, "business": "cafe", "day": "2025-06-13", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-06-14", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 8567"}
+{"account": "Delivery", "amount": -4481, "business": "cafe", "day": "2025-06-15", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Delivery", "amount": -5138, "business": "cafe", "day": "2025-06-20", "label": "Delivery", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****8909"}
+{"account": "Delivery", "amount": -8906, "business": "cafe", "day": "2025-06-25", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4977"}
+{"account": "Sales", "amount": 59932, "business": "cafe", "day": "2025-06-26", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -7230, "business": "cafe", "day": "2025-06-27", "label": "Food and supplies", "merchant": "HOLLY PRODUCE", "text": "TAP *HOLLY PRODUCE"}
+{"account": "Food and supplies", "amount": -49842, "business": "cafe", "day": "2025-06-30", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 5419"}
+{"account": "Delivery", "amount": -7946, "business": "cafe", "day": "2025-06-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8436"}
+{"account": "Delivery", "amount": -7992, "business": "cafe", "day": "2025-06-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Delivery", "amount": -4028, "business": "cafe", "day": "2025-07-04", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9854"}
+{"account": "Sales", "amount": 106339, "business": "cafe", "day": "2025-07-05", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -5180, "business": "cafe", "day": "2025-07-06", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9397"}
+{"account": "Delivery", "amount": -8060, "business": "cafe", "day": "2025-07-07", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL 7180"}
+{"account": "Sales", "amount": 93727, "business": "cafe", "day": "2025-07-08", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 110495, "business": "cafe", "day": "2025-07-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-07-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Sales", "amount": 53497, "business": "cafe", "day": "2025-07-13", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 146973, "business": "cafe", "day": "2025-07-13", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-07-14", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****3059"}
+{"account": "Food and supplies", "amount": -45226, "business": "cafe", "day": "2025-07-17", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Delivery", "amount": -8611, "business": "cafe", "day": "2025-07-17", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 26343, "business": "cafe", "day": "2025-07-18", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Delivery", "amount": -5209, "business": "cafe", "day": "2025-07-22", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Delivery", "amount": -5081, "business": "cafe", "day": "2025-07-26", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7582"}
+{"account": null, "amount": -33152, "business": "cafe", "day": "2025-07-28", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 765"}
+{"account": "Delivery", "amount": -5560, "business": "cafe", "day": "2025-07-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8981"}
+{"account": "Delivery", "amount": -5617, "business": "cafe", "day": "2025-07-30", "label": "Delivery", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Food and supplies", "amount": -40825, "business": "cafe", "day": "2025-08-02", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #1152"}
+{"account": "Owner draws", "amount": -6859, "business": "cafe", "day": "2025-08-05", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Owner draws", "amount": -4073, "business": "cafe", "day": "2025-08-06", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9881"}
+{"account": "Owner draws", "amount": -4492, "business": "cafe", "day": "2025-08-08", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9675"}
+{"account": "Owner draws", "amount": -4929, "business": "cafe", "day": "2025-08-09", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9491"}
+{"account": "Sales", "amount": 54121, "business": "cafe", "day": "2025-08-12", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 97778, "business": "cafe", "day": "2025-08-12", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-08-12", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****2638"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-08-13", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 2916"}
+{"account": "Food and supplies", "amount": -40553, "business": "cafe", "day": "2025-08-21", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Food and supplies", "amount": -55435, "business": "cafe", "day": "2025-08-31", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 9671"}
+{"account": "Sales", "amount": 101012, "business": "cafe", "day": "2025-09-02", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -7498, "business": "cafe", "day": "2025-09-04", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4418"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-09-09", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #5845"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-09-12", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 7806"}
+{"account": "Owner draws", "amount": -8665, "business": "cafe", "day": "2025-09-15", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Owner draws", "amount": -7317, "business": "cafe", "day": "2025-09-19", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5115"}
+{"account": "Repairs", "amount": -889, "business": "cafe", "day": "2025-09-20", "label": "Repairs", "merchant": "NOVA HARDWARE", "text": "TAP *NOVA HARDWARE"}
+{"account": "Food and supplies", "amount": -37985, "business": "cafe", "day": "2025-09-23", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 4397"}
+{"account": "Food and supplies", "amount": -29398, "business": "cafe", "day": "2025-09-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #1727"}
+{"account": "Food and supplies", "amount": -15554, "business": "cafe", "day": "2025-09-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #5784"}
+{"account": "Repairs", "amount": -21748, "business": "cafe", "day": "2025-09-27", "label": "Repairs", "merchant": "NOVA HARDWARE", "text": "TAP *NOVA HARDWARE"}
+{"account": "Sales", "amount": 35972, "business": "cafe", "day": "2025-09-28", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -23893, "business": "cafe", "day": "2025-09-28", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****7600"}
+{"account": "Owner draws", "amount": -8939, "business": "cafe", "day": "2025-09-30", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3704"}
+{"account": null, "amount": -138919, "business": "cafe", "day": "2025-10-03", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 949"}
+{"account": "Sales", "amount": 87110, "business": "cafe", "day": "2025-10-07", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -6765, "business": "cafe", "day": "2025-10-08", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #2900"}
+{"account": "Meals", "amount": -24182, "business": "cafe", "day": "2025-10-09", "label": "Meals", "merchant": "MOSS DINER", "text": "TAP *MOSS DINER"}
+{"account": "Food and supplies", "amount": -16126, "business": "cafe", "day": "2025-10-10", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-10-11", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****1274"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-10-11", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****4526"}
+{"account": "Owner draws", "amount": -7320, "business": "cafe", "day": "2025-10-12", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Owner draws", "amount": -5451, "business": "cafe", "day": "2025-10-12", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Food and supplies", "amount": -39758, "business": "cafe", "day": "2025-10-12", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****3952"}
+{"account": "Owner draws", "amount": -8175, "business": "cafe", "day": "2025-10-13", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5356"}
+{"account": null, "amount": -44572, "business": "cafe", "day": "2025-10-17", "label": "Meals", "merchant": "CHQ", "text": "CHQ 872"}
+{"account": "Owner draws", "amount": -5315, "business": "cafe", "day": "2025-10-18", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7171"}
+{"account": "Sales", "amount": 81240, "business": "cafe", "day": "2025-10-24", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -52368, "business": "cafe", "day": "2025-10-25", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 8274"}
+{"account": "Food and supplies", "amount": -49805, "business": "cafe", "day": "2025-10-29", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #8520"}
+{"account": "Sales", "amount": 98560, "business": "cafe", "day": "2025-11-02", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -26140, "business": "cafe", "day": "2025-11-02", "label": "Packaging", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Food and supplies", "amount": -34449, "business": "cafe", "day": "2025-11-05", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Owner draws", "amount": -8310, "business": "cafe", "day": "2025-11-05", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2372"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-11-10", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #2237"}
+{"account": "Sales", "amount": 90101, "business": "cafe", "day": "2025-11-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 90656, "business": "cafe", "day": "2025-11-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -7987, "business": "cafe", "day": "2025-11-11", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5639"}
+{"account": "Food and supplies", "amount": -21008, "business": "cafe", "day": "2025-11-13", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 4509"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-11-13", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #4257"}
+{"account": null, "amount": -110994, "business": "cafe", "day": "2025-11-14", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 753"}
+{"account": "Sales", "amount": 54037, "business": "cafe", "day": "2025-11-14", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -8016, "business": "cafe", "day": "2025-11-20", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5730"}
+{"account": "Repairs", "amount": -20697, "business": "cafe", "day": "2025-11-21", "label": "Repairs", "merchant": "JUNO HARDWARE", "text": "TAP *JUNO HARDWARE"}
+{"account": "Sales", "amount": 115041, "business": "cafe", "day": "2025-11-26", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -27595, "business": "cafe", "day": "2025-11-26", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY 4509"}
+{"account": "Food and supplies", "amount": -46916, "business": "cafe", "day": "2025-11-29", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****8210"}
+{"account": null, "amount": -121211, "business": "cafe", "day": "2025-12-03", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 864"}
+{"account": "Sales", "amount": 126117, "business": "cafe", "day": "2025-12-03", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -36230, "business": "cafe", "day": "2025-12-03", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****4740"}
+{"account": "Sales", "amount": 79910, "business": "cafe", "day": "2025-12-05", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -27415, "business": "cafe", "day": "2025-12-05", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "GOLDCREST BAKERY PREAUTH"}
+{"account": "Owner draws", "amount": -6124, "business": "cafe", "day": "2025-12-05", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****1301"}
+{"account": "Food and supplies", "amount": -57959, "business": "cafe", "day": "2025-12-08", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #2782"}
+{"account": "Bank fees", "amount": -1200, "business": "cafe", "day": "2025-12-09", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5435"}
+{"account": "Sales", "amount": 37422, "business": "cafe", "day": "2025-12-10", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 42976, "business": "cafe", "day": "2025-12-11", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Insurance", "amount": -21000, "business": "cafe", "day": "2025-12-13", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 6265"}
+{"account": "Owner draws", "amount": -8574, "business": "cafe", "day": "2025-12-13", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 131774, "business": "cafe", "day": "2025-12-15", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -8006, "business": "cafe", "day": "2025-12-15", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****8182"}
+{"account": "Sales", "amount": 112091, "business": "cafe", "day": "2025-12-19", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Owner draws", "amount": -7997, "business": "cafe", "day": "2025-12-19", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #3639"}
+{"account": "Food and supplies", "amount": -55685, "business": "cafe", "day": "2025-12-19", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****7718"}
+{"account": "Sales", "amount": 56515, "business": "cafe", "day": "2025-12-20", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Sales", "amount": 75119, "business": "cafe", "day": "2025-12-25", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Food and supplies", "amount": -45051, "business": "cafe", "day": "2025-12-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #5510"}
+{"account": "Food and supplies", "amount": -40504, "business": "cafe", "day": "2025-12-27", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "VISA DEBIT GOLDCREST BAKERY ****2447"}
+{"account": "Food and supplies", "amount": -23592, "business": "cafe", "day": "2025-12-28", "label": "Food and supplies", "merchant": "GOLDCREST BAKERY", "text": "POS PURCHASE GOLDCREST BAKERY #9525"}
+{"account": "Owner draws", "amount": -6868, "business": "cafe", "day": "2025-12-28", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Owner draws", "amount": -4156, "business": "cafe", "day": "2025-12-28", "label": "Owner draws", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 30865, "business": "cafe", "day": "2025-12-31", "label": "Sales", "merchant": "FOODHOP PAYOUT", "text": "FOODHOP PAYOUT"}
+{"account": "Fuel", "amount": -12911, "business": "landscaping", "day": "2025-01-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #1995"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-01-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 6034"}
+{"account": "Fuel", "amount": -10599, "business": "landscaping", "day": "2025-01-05", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4143"}
+{"account": "Equipment rental", "amount": -24127, "business": "landscaping", "day": "2025-01-09", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "POS PURCHASE RENTALL EQUIPMENT #3235"}
+{"account": "Fuel", "amount": -11694, "business": "landscaping", "day": "2025-01-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 1717"}
+{"account": "Materials", "amount": -54941, "business": "landscaping", "day": "2025-01-11", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7507"}
+{"account": "Materials", "amount": -94698, "business": "landscaping", "day": "2025-01-12", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Materials", "amount": -248244, "business": "landscaping", "day": "2025-01-14", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #3638"}
+{"account": "Materials", "amount": -244797, "business": "landscaping", "day": "2025-01-14", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****8391"}
+{"account": "Equipment rental", "amount": -10935, "business": "landscaping", "day": "2025-01-16", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-01-16", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****5716"}
+{"account": "Materials", "amount": -236058, "business": "landscaping", "day": "2025-01-17", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 2793"}
+{"account": "Equipment rental", "amount": -21923, "business": "landscaping", "day": "2025-01-18", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Equipment rental", "amount": -44959, "business": "landscaping", "day": "2025-01-20", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -9556, "business": "landscaping", "day": "2025-01-22", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2242"}
+{"account": "Meals", "amount": -8799, "business": "landscaping", "day": "2025-01-25", "label": "Meals", "merchant": "HARBOR DINER", "text": "TAP *HARBOR DINER"}
+{"account": "Fuel", "amount": -11864, "business": "landscaping", "day": "2025-01-27", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8955"}
+{"account": "Materials", "amount": -110970, "business": "landscaping", "day": "2025-01-30", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7726"}
+{"account": "Materials", "amount": -91991, "business": "landscaping", "day": "2025-02-01", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****5342"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-02-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****3042"}
+{"account": "Office supplies", "amount": -938, "business": "landscaping", "day": "2025-02-05", "label": "Office supplies", "merchant": "MOSS PRINT", "text": "TAP *MOSS PRINT"}
+{"account": "Fuel", "amount": -8676, "business": "landscaping", "day": "2025-02-06", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****9576"}
+{"account": "Materials", "amount": -216823, "business": "landscaping", "day": "2025-02-08", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #7931"}
+{"account": "Equipment rental", "amount": -32970, "business": "landscaping", "day": "2025-02-09", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT 7169"}
+{"account": "Fuel", "amount": -12732, "business": "landscaping", "day": "2025-02-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Materials", "amount": -60922, "business": "landscaping", "day": "2025-02-12", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Materials", "amount": -234049, "business": "landscaping", "day": "2025-02-13", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 6775"}
+{"account": "Materials", "amount": -73758, "business": "landscaping", "day": "2025-02-13", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****6047"}
+{"account": "Materials", "amount": -168988, "business": "landscaping", "day": "2025-02-14", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #8124"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-02-18", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Equipment rental", "amount": -43173, "business": "landscaping", "day": "2025-02-18", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -4002, "business": "landscaping", "day": "2025-02-21", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8906"}
+{"account": "Fuel", "amount": -4842, "business": "landscaping", "day": "2025-02-23", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 1641"}
+{"account": "Equipment rental", "amount": -57152, "business": "landscaping", "day": "2025-02-26", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -4136, "business": "landscaping", "day": "2025-02-28", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2597"}
+{"account": "Fuel", "amount": -7460, "business": "landscaping", "day": "2025-03-01", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7797"}
+{"account": "Materials", "amount": -183578, "business": "landscaping", "day": "2025-03-02", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #9156"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-03-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****5869"}
+{"account": "Fuel", "amount": -12503, "business": "landscaping", "day": "2025-03-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #5775"}
+{"account": "Fuel", "amount": -11297, "business": "landscaping", "day": "2025-03-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6594"}
+{"account": "Office supplies", "amount": -5002, "business": "landscaping", "day": "2025-03-03", "label": "Office supplies", "merchant": "JUNO PRINT", "text": "TAP *JUNO PRINT"}
+{"account": "Materials", "amount": -43954, "business": "landscaping", "day": "2025-03-04", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 5917"}
+{"account": "Fuel", "amount": -13430, "business": "landscaping", "day": "2025-03-04", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 3751"}
+{"account": "Sales", "amount": 239411, "business": "landscaping", "day": "2025-03-07", "label": "Sales", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": "Fuel", "amount": -5464, "business": "landscaping", "day": "2025-03-07", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Fuel", "amount": -10885, "business": "landscaping", "day": "2025-03-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 57287, "business": "landscaping", "day": "2025-03-11", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Sales", "amount": 188647, "business": "landscaping", "day": "2025-03-11", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Fuel", "amount": -10867, "business": "landscaping", "day": "2025-03-11", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #3991"}
+{"account": "Fuel", "amount": -5981, "business": "landscaping", "day": "2025-03-12", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4079"}
+{"account": "Fuel", "amount": -11822, "business": "landscaping", "day": "2025-03-15", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8505"}
+{"account": "Office supplies", "amount": -23331, "business": "landscaping", "day": "2025-03-15", "label": "Office supplies", "merchant": "PINE PRINT", "text": "TAP *PINE PRINT"}
+{"account": "Meals", "amount": -23815, "business": "landscaping", "day": "2025-03-18", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-03-19", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Equipment rental", "amount": -59886, "business": "landscaping", "day": "2025-03-20", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "POS PURCHASE RENTALL EQUIPMENT #7901"}
+{"account": "Equipment rental", "amount": -25522, "business": "landscaping", "day": "2025-03-20", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT 3173"}
+{"account": "Equipment rental", "amount": -51232, "business": "landscaping", "day": "2025-03-24", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****5432"}
+{"account": "Sales", "amount": 154460, "business": "landscaping", "day": "2025-03-27", "label": "Sales", "merchant": "R ADEYEMI", "text": "E-TFR FROM R ADEYEMI"}
+{"account": "Materials", "amount": -49701, "business": "landscaping", "day": "2025-03-29", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -11442, "business": "landscaping", "day": "2025-03-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Fuel", "amount": -6888, "business": "landscaping", "day": "2025-04-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7396"}
+{"account": "Fuel", "amount": -4754, "business": "landscaping", "day": "2025-04-04", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4423"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-04-05", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #1109"}
+{"account": "Fuel", "amount": -6948, "business": "landscaping", "day": "2025-04-06", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****5228"}
+{"account": "Equipment rental", "amount": -32844, "business": "landscaping", "day": "2025-04-09", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT 7993"}
+{"account": "Fuel", "amount": -6456, "business": "landscaping", "day": "2025-04-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5419"}
+{"account": "Equipment rental", "amount": -57807, "business": "landscaping", "day": "2025-04-11", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -6062, "business": "landscaping", "day": "2025-04-15", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****5826"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-04-18", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #9977"}
+{"account": "Materials", "amount": -129431, "business": "landscaping", "day": "2025-04-19", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #8154"}
+{"account": "Fuel", "amount": -9618, "business": "landscaping", "day": "2025-04-19", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3141"}
+{"account": "Fuel", "amount": -10593, "business": "landscaping", "day": "2025-04-20", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9694"}
+{"account": "Materials", "amount": -220693, "business": "landscaping", "day": "2025-04-23", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****4203"}
+{"account": "Materials", "amount": -168405, "business": "landscaping", "day": "2025-04-27", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****4854"}
+{"account": "Materials", "amount": -80717, "business": "landscaping", "day": "2025-04-29", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #9048"}
+{"account": "Equipment rental", "amount": -13578, "business": "landscaping", "day": "2025-04-30", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****3454"}
+{"account": "Equipment rental", "amount": -36047, "business": "landscaping", "day": "2025-05-02", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "POS PURCHASE RENTALL EQUIPMENT #3699"}
+{"account": null, "amount": -72753, "business": "landscaping", "day": "2025-05-05", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 531"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-05-05", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****8131"}
+{"account": "Equipment rental", "amount": -12616, "business": "landscaping", "day": "2025-05-07", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "POS PURCHASE RENTALL EQUIPMENT #2356"}
+{"account": "Equipment rental", "amount": -44261, "business": "landscaping", "day": "2025-05-08", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Materials", "amount": -47152, "business": "landscaping", "day": "2025-05-08", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****3596"}
+{"account": "Fuel", "amount": -11190, "business": "landscaping", "day": "2025-05-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7098"}
+{"account": "Fuel", "amount": -12903, "business": "landscaping", "day": "2025-05-14", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2492"}
+{"account": "Equipment rental", "amount": -21706, "business": "landscaping", "day": "2025-05-16", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-05-19", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #2052"}
+{"account": "Sales", "amount": 259282, "business": "landscaping", "day": "2025-05-23", "label": "Sales", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": "Materials", "amount": -226460, "business": "landscaping", "day": "2025-05-24", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 8259"}
+{"account": "Materials", "amount": -117229, "business": "landscaping", "day": "2025-05-24", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Materials", "amount": -128540, "business": "landscaping", "day": "2025-05-24", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****5779"}
+{"account": "Fuel", "amount": -12792, "business": "landscaping", "day": "2025-05-29", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7622"}
+{"account": "Sales", "amount": 114907, "business": "landscaping", "day": "2025-05-30", "label": "Sales", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": "Sales", "amount": 199277, "business": "landscaping", "day": "2025-06-02", "label": "Sales", "merchant": "R ADEYEMI", "text": "E-TFR FROM R ADEYEMI"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-06-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****6809"}
+{"account": "Sales", "amount": 176260, "business": "landscaping", "day": "2025-06-06", "label": "Utilities", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": "Sales", "amount": 48046, "business": "landscaping", "day": "2025-06-08", "label": "Sales", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": "Fuel", "amount": -11634, "business": "landscaping", "day": "2025-06-08", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4800"}
+{"account": "Office supplies", "amount": -6111, "business": "landscaping", "day": "2025-06-08", "label": "Office supplies", "merchant": "SAGE PRINT", "text": "TAP *SAGE PRINT"}
+{"account": "Fuel", "amount": -10877, "business": "landscaping", "day": "2025-06-09", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****9572"}
+{"account": "Sales", "amount": 129915, "business": "landscaping", "day": "2025-06-10", "label": "Equipment rental", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Fuel", "amount": -4661, "business": "landscaping", "day": "2025-06-12", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 3694"}
+{"account": "Materials", "amount": -226708, "business": "landscaping", "day": "2025-06-12", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****4769"}
+{"account": "Fuel", "amount": -11829, "business": "landscaping", "day": "2025-06-13", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #2386"}
+{"account": "Fuel", "amount": -8949, "business": "landscaping", "day": "2025-06-14", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****6797"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-06-16", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****3053"}
+{"account": "Fuel", "amount": -7518, "business": "landscaping", "day": "2025-06-20", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8135"}
+{"account": null, "amount": -128353, "business": "landscaping", "day": "2025-06-21", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 332"}
+{"account": "Fuel", "amount": -5173, "business": "landscaping", "day": "2025-06-23", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6726"}
+{"account": "Fuel", "amount": -4713, "business": "landscaping", "day": "2025-06-23", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4872"}
+{"account": "Sales", "amount": 132209, "business": "landscaping", "day": "2025-06-27", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Materials", "amount": -167356, "business": "landscaping", "day": "2025-06-29", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****6133"}
+{"account": "Fuel", "amount": -13162, "business": "landscaping", "day": "2025-06-29", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4033"}
+{"account": "Equipment rental", "amount": -51989, "business": "landscaping", "day": "2025-06-30", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT 4931"}
+{"account": "Fuel", "amount": -5776, "business": "landscaping", "day": "2025-07-01", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-07-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Equipment rental", "amount": -37951, "business": "landscaping", "day": "2025-07-09", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Materials", "amount": -33363, "business": "landscaping", "day": "2025-07-10", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****7268"}
+{"account": "Equipment rental", "amount": -14032, "business": "landscaping", "day": "2025-07-11", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****2092"}
+{"account": "Materials", "amount": -80672, "business": "landscaping", "day": "2025-07-15", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #6868"}
+{"account": "Meals", "amount": -20702, "business": "landscaping", "day": "2025-07-15", "label": "Meals", "merchant": "CLOVER DINER", "text": "TAP *CLOVER DINER"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-07-16", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5034"}
+{"account": "Materials", "amount": -225807, "business": "landscaping", "day": "2025-07-19", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #9488"}
+{"account": "Materials", "amount": -120517, "business": "landscaping", "day": "2025-07-21", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #5448"}
+{"account": "Office supplies", "amount": -23349, "business": "landscaping", "day": "2025-07-21", "label": "Office supplies", "merchant": "FABLE PRINT", "text": "TAP *FABLE PRINT"}
+{"account": "Fuel", "amount": -4526, "business": "landscaping", "day": "2025-07-22", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****2625"}
+{"account": "Sales", "amount": 163278, "business": "landscaping", "day": "2025-07-23", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Fuel", "amount": -5726, "business": "landscaping", "day": "2025-07-23", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****9635"}
+{"account": "Equipment rental", "amount": -12215, "business": "landscaping", "day": "2025-07-25", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Materials", "amount": -173488, "business": "landscaping", "day": "2025-07-28", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #4743"}
+{"account": null, "amount": -40685, "business": "landscaping", "day": "2025-07-29", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 365"}
+{"account": "Office supplies", "amount": -24711, "business": "landscaping", "day": "2025-07-29", "label": "Office supplies", "merchant": "BRAMBLE PRINT", "text": "TAP *BRAMBLE PRINT"}
+{"account": null, "amount": -139066, "business": "landscaping", "day": "2025-07-31", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 385"}
+{"account": "Fuel", "amount": -7976, "business": "landscaping", "day": "2025-07-31", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8210"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-08-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 8696"}
+{"account": "Sales", "amount": 264356, "business": "landscaping", "day": "2025-08-07", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Equipment rental", "amount": -43800, "business": "landscaping", "day": "2025-08-08", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": null, "amount": -110512, "business": "landscaping", "day": "2025-08-10", "label": "Meals", "merchant": "CHQ", "text": "CHQ 298"}
+{"account": "Fuel", "amount": -4919, "business": "landscaping", "day": "2025-08-10", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****9288"}
+{"account": null, "amount": -34786, "business": "landscaping", "day": "2025-08-13", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 729"}
+{"account": "Materials", "amount": -212501, "business": "landscaping", "day": "2025-08-14", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 2177"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-08-18", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Materials", "amount": -28756, "business": "landscaping", "day": "2025-08-19", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -12113, "business": "landscaping", "day": "2025-08-19", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Fuel", "amount": -4765, "business": "landscaping", "day": "2025-08-21", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Equipment rental", "amount": -10836, "business": "landscaping", "day": "2025-08-21", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT 3048"}
+{"account": "Office supplies", "amount": -12261, "business": "landscaping", "day": "2025-08-22", "label": "Office supplies", "merchant": "DUNE PRINT", "text": "TAP *DUNE PRINT"}
+{"account": "Small tools", "amount": -22238, "business": "landscaping", "day": "2025-08-23", "label": "Small tools", "merchant": "CEDAR HARDWARE", "text": "TAP *CEDAR HARDWARE"}
+{"account": "Materials", "amount": -136092, "business": "landscaping", "day": "2025-08-24", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****8312"}
+{"account": "Fuel", "amount": -10546, "business": "landscaping", "day": "2025-08-25", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9118"}
+{"account": null, "amount": -8002, "business": "landscaping", "day": "2025-08-27", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 185"}
+{"account": "Fuel", "amount": -7804, "business": "landscaping", "day": "2025-08-27", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Small tools", "amount": -4386, "business": "landscaping", "day": "2025-08-31", "label": "Small tools", "merchant": "BIRCH HARDWARE", "text": "TAP *BIRCH HARDWARE"}
+{"account": "Fuel", "amount": -10090, "business": "landscaping", "day": "2025-09-01", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****1936"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-09-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Sales", "amount": 193501, "business": "landscaping", "day": "2025-09-06", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Fuel", "amount": -5767, "business": "landscaping", "day": "2025-09-06", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 220494, "business": "landscaping", "day": "2025-09-09", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Materials", "amount": -86244, "business": "landscaping", "day": "2025-09-10", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Sales", "amount": 148313, "business": "landscaping", "day": "2025-09-13", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Sales", "amount": 97327, "business": "landscaping", "day": "2025-09-15", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Equipment rental", "amount": -46902, "business": "landscaping", "day": "2025-09-15", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****6340"}
+{"account": "Fuel", "amount": -12653, "business": "landscaping", "day": "2025-09-17", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #6827"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-09-17", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****3566"}
+{"account": "Fuel", "amount": -10844, "business": "landscaping", "day": "2025-09-20", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #7352"}
+{"account": "Small tools", "amount": -20159, "business": "landscaping", "day": "2025-09-20", "label": "Small tools", "merchant": "BIRCH HARDWARE", "text": "TAP *BIRCH HARDWARE"}
+{"account": "Fuel", "amount": -7294, "business": "landscaping", "day": "2025-09-22", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****6479"}
+{"account": "Materials", "amount": -95813, "business": "landscaping", "day": "2025-09-23", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -9202, "business": "landscaping", "day": "2025-09-23", "label": "Insurance", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #2981"}
+{"account": "Materials", "amount": -37711, "business": "landscaping", "day": "2025-09-24", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -11127, "business": "landscaping", "day": "2025-09-24", "label": "Equipment rental", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2251"}
+{"account": "Materials", "amount": -63098, "business": "landscaping", "day": "2025-09-28", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #7120"}
+{"account": "Fuel", "amount": -6333, "business": "landscaping", "day": "2025-09-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #1816"}
+{"account": "Meals", "amount": -14903, "business": "landscaping", "day": "2025-09-30", "label": "Meals", "merchant": "HARBOR DINER", "text": "TAP *HARBOR DINER"}
+{"account": null, "amount": -128155, "business": "landscaping", "day": "2025-10-03", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 195"}
+{"account": "Fuel", "amount": -10877, "business": "landscaping", "day": "2025-10-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8062"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-10-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": null, "amount": -31607, "business": "landscaping", "day": "2025-10-04", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 845"}
+{"account": "Equipment rental", "amount": -23098, "business": "landscaping", "day": "2025-10-04", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****4100"}
+{"account": "Equipment rental", "amount": -26966, "business": "landscaping", "day": "2025-10-07", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "POS PURCHASE RENTALL EQUIPMENT #7026"}
+{"account": null, "amount": -127749, "business": "landscaping", "day": "2025-10-09", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 554"}
+{"account": "Fuel", "amount": -9520, "business": "landscaping", "day": "2025-10-09", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-10-16", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 1546"}
+{"account": "Fuel", "amount": -5723, "business": "landscaping", "day": "2025-10-16", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7170"}
+{"account": "Materials", "amount": -37808, "business": "landscaping", "day": "2025-10-17", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -7142, "business": "landscaping", "day": "2025-10-17", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #8155"}
+{"account": "Sales", "amount": 268491, "business": "landscaping", "day": "2025-10-19", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Equipment rental", "amount": -34276, "business": "landscaping", "day": "2025-10-23", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Equipment rental", "amount": -45690, "business": "landscaping", "day": "2025-10-25", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -11211, "business": "landscaping", "day": "2025-10-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9402"}
+{"account": "Sales", "amount": 164861, "business": "landscaping", "day": "2025-10-28", "label": "Sales", "merchant": "R ADEYEMI", "text": "E-TFR FROM R ADEYEMI"}
+{"account": "Fuel", "amount": -5175, "business": "landscaping", "day": "2025-10-28", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Materials", "amount": -92779, "business": "landscaping", "day": "2025-10-30", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7660"}
+{"account": "Fuel", "amount": -7771, "business": "landscaping", "day": "2025-10-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9771"}
+{"account": "Equipment rental", "amount": -40096, "business": "landscaping", "day": "2025-10-31", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "VISA DEBIT RENTALL EQUIPMENT ****7252"}
+{"account": "Materials", "amount": -182885, "business": "landscaping", "day": "2025-11-02", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****8539"}
+{"account": "Sales", "amount": 191376, "business": "landscaping", "day": "2025-11-03", "label": "Sales", "merchant": "Y ORTIZ", "text": "E-TFR FROM Y ORTIZ"}
+{"account": "Fuel", "amount": -6951, "business": "landscaping", "day": "2025-11-03", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6049"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-11-04", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Materials", "amount": -30961, "business": "landscaping", "day": "2025-11-08", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****1933"}
+{"account": "Fuel", "amount": -8036, "business": "landscaping", "day": "2025-11-09", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Materials", "amount": -85670, "business": "landscaping", "day": "2025-11-11", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #7552"}
+{"account": "Fuel", "amount": -12455, "business": "landscaping", "day": "2025-11-13", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #2661"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-11-17", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #4148"}
+{"account": "Materials", "amount": -158981, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY PREAUTH"}
+{"account": "Fuel", "amount": -13579, "business": "landscaping", "day": "2025-11-18", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Materials", "amount": -31651, "business": "landscaping", "day": "2025-11-18", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****6558"}
+{"account": "Fuel", "amount": -8002, "business": "landscaping", "day": "2025-11-19", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6738"}
+{"account": "Fuel", "amount": -4652, "business": "landscaping", "day": "2025-11-21", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****5210"}
+{"account": "Fuel", "amount": -9976, "business": "landscaping", "day": "2025-11-25", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5878"}
+{"account": "Fuel", "amount": -11666, "business": "landscaping", "day": "2025-11-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Fuel", "amount": -9331, "business": "landscaping", "day": "2025-11-28", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8140"}
+{"account": "Fuel", "amount": -7457, "business": "landscaping", "day": "2025-11-30", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7036"}
+{"account": "Materials", "amount": -180179, "business": "landscaping", "day": "2025-12-01", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #8236"}
+{"account": "Fuel", "amount": -6147, "business": "landscaping", "day": "2025-12-01", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****2031"}
+{"account": "Insurance", "amount": -21000, "business": "landscaping", "day": "2025-12-02", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 4569"}
+{"account": "Equipment rental", "amount": -35730, "business": "landscaping", "day": "2025-12-03", "label": "Equipment rental", "merchant": "RENTALL EQUIPMENT", "text": "RENTALL EQUIPMENT PREAUTH"}
+{"account": "Fuel", "amount": -6982, "business": "landscaping", "day": "2025-12-05", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 4518"}
+{"account": "Fuel", "amount": -7249, "business": "landscaping", "day": "2025-12-06", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 8728"}
+{"account": null, "amount": -115346, "business": "landscaping", "day": "2025-12-10", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 727"}
+{"account": "Materials", "amount": -70580, "business": "landscaping", "day": "2025-12-13", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****3284"}
+{"account": "Fuel", "amount": -13058, "business": "landscaping", "day": "2025-12-18", "label": "Fuel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Small tools", "amount": -4708, "business": "landscaping", "day": "2025-12-18", "label": "Small tools", "merchant": "BIRCH HARDWARE", "text": "TAP *BIRCH HARDWARE"}
+{"account": "Bank fees", "amount": -1200, "business": "landscaping", "day": "2025-12-18", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****5954"}
+{"account": "Materials", "amount": -52333, "business": "landscaping", "day": "2025-12-20", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 6009"}
+{"account": "Materials", "amount": -118240, "business": "landscaping", "day": "2025-12-25", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "POS PURCHASE GREENROOTS NURSERY #9245"}
+{"account": "Fuel", "amount": -6230, "business": "landscaping", "day": "2025-12-25", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4243"}
+{"account": "Materials", "amount": -102544, "business": "landscaping", "day": "2025-12-26", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "GREENROOTS NURSERY 7857"}
+{"account": "Fuel", "amount": -6114, "business": "landscaping", "day": "2025-12-26", "label": "Fuel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3344"}
+{"account": null, "amount": -53740, "business": "landscaping", "day": "2025-12-28", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 720"}
+{"account": "Fuel", "amount": -11682, "business": "landscaping", "day": "2025-12-29", "label": "Fuel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #3366"}
+{"account": "Meals", "amount": -15982, "business": "landscaping", "day": "2025-12-31", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": "Materials", "amount": -50648, "business": "landscaping", "day": "2025-12-31", "label": "Materials", "merchant": "GREENROOTS NURSERY", "text": "VISA DEBIT GREENROOTS NURSERY ****7831"}
+{"account": "Travel", "amount": -5630, "business": "physio", "day": "2025-01-04", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 281608, "business": "physio", "day": "2025-01-05", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Meals", "amount": -3165, "business": "physio", "day": "2025-01-09", "label": "Meals", "merchant": "HARBOR DINER", "text": "TAP *HARBOR DINER"}
+{"account": "Travel", "amount": -6381, "business": "physio", "day": "2025-01-19", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-01-24", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-01-27", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #6559"}
+{"account": "Meals", "amount": -7675, "business": "physio", "day": "2025-02-03", "label": "Meals", "merchant": "HARBOR DINER", "text": "TAP *HARBOR DINER"}
+{"account": null, "amount": -50813, "business": "physio", "day": "2025-02-13", "label": "Meals", "merchant": "CHQ", "text": "CHQ 516"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-02-22", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Clinic supplies", "amount": -3664, "business": "physio", "day": "2025-02-23", "label": "Clinic supplies", "merchant": "TULIP MEDICAL", "text": "TAP *TULIP MEDICAL"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-02-27", "label": "Laundry", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Meals", "amount": -15584, "business": "physio", "day": "2025-03-05", "label": "Meals", "merchant": "OAK DINER", "text": "TAP *OAK DINER"}
+{"account": "Travel", "amount": -9427, "business": "physio", "day": "2025-03-07", "label": "Travel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #5521"}
+{"account": "Travel", "amount": -5391, "business": "physio", "day": "2025-03-07", "label": "Travel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9734"}
+{"account": "Clinic supplies", "amount": -21091, "business": "physio", "day": "2025-03-10", "label": "Clinic supplies", "merchant": "TULIP MEDICAL", "text": "TAP *TULIP MEDICAL"}
+{"account": "Meals", "amount": -17476, "business": "physio", "day": "2025-03-15", "label": "Meals", "merchant": "DUNE DINER", "text": "TAP *DUNE DINER"}
+{"account": null, "amount": -135274, "business": "physio", "day": "2025-03-21", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 324"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-03-23", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-03-25", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****7474"}
+{"account": "Travel", "amount": -4929, "business": "physio", "day": "2025-04-01", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 9564"}
+{"account": "Travel", "amount": -9051, "business": "physio", "day": "2025-04-06", "label": "Travel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #9795"}
+{"account": "Travel", "amount": -5860, "business": "physio", "day": "2025-04-11", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7562"}
+{"account": null, "amount": -12361, "business": "physio", "day": "2025-04-12", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 206"}
+{"account": "Travel", "amount": -9758, "business": "physio", "day": "2025-04-12", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 6879"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-04-23", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 3593"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-04-28", "label": "Meals", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": null, "amount": -69180, "business": "physio", "day": "2025-05-07", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 869"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-05-22", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "VISA DEBIT MONTHLY SERVICE FEE ****4223"}
+{"account": null, "amount": -27892, "business": "physio", "day": "2025-05-24", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 598"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-05-25", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Travel", "amount": -10005, "business": "physio", "day": "2025-05-30", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****5313"}
+{"account": "Travel", "amount": -5328, "business": "physio", "day": "2025-06-09", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****7932"}
+{"account": "Meals", "amount": -1333, "business": "physio", "day": "2025-06-11", "label": "Meals", "merchant": "ORCHID DINER", "text": "TAP *ORCHID DINER"}
+{"account": null, "amount": -37935, "business": "physio", "day": "2025-06-21", "label": "Meals", "merchant": "CHQ", "text": "CHQ 506"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-06-22", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": null, "amount": -141160, "business": "physio", "day": "2025-06-23", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 172"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-06-27", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Meals", "amount": -9624, "business": "physio", "day": "2025-07-04", "label": "Insurance", "merchant": "OAK DINER", "text": "TAP *OAK DINER"}
+{"account": "Travel", "amount": -6033, "business": "physio", "day": "2025-07-05", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 5244"}
+{"account": "Travel", "amount": -5097, "business": "physio", "day": "2025-07-08", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****3830"}
+{"account": null, "amount": -57635, "business": "physio", "day": "2025-07-10", "label": "Meals", "merchant": "CHQ", "text": "CHQ 139"}
+{"account": "Sales", "amount": 199907, "business": "physio", "day": "2025-07-10", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-07-22", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE PREAUTH"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-07-27", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "POS PURCHASE BLUE SPRUCE INSURANCE #7713"}
+{"account": "Sales", "amount": 124807, "business": "physio", "day": "2025-08-01", "label": "Sales", "merchant": "P HANSEN", "text": "E-TFR FROM P HANSEN"}
+{"account": null, "amount": -75029, "business": "physio", "day": "2025-08-02", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 330"}
+{"account": "Travel", "amount": -4458, "business": "physio", "day": "2025-08-13", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Sales", "amount": 137363, "business": "physio", "day": "2025-08-18", "label": "Sales", "merchant": "Q KOWALSKI", "text": "E-TFR FROM Q KOWALSKI"}
+{"account": "Travel", "amount": -11517, "business": "physio", "day": "2025-08-19", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-08-22", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 3282"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-08-26", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Office supplies", "amount": -10068, "business": "physio", "day": "2025-08-29", "label": "Office supplies", "merchant": "JUNO PRINT", "text": "TAP *JUNO PRINT"}
+{"account": "Meals", "amount": -17723, "business": "physio", "day": "2025-09-10", "label": "Meals", "merchant": "NOVA DINER", "text": "TAP *NOVA DINER"}
+{"account": null, "amount": -127873, "business": "physio", "day": "2025-09-13", "label": "Meals", "merchant": "CHQ", "text": "CHQ 628"}
+{"account": null, "amount": -77125, "business": "physio", "day": "2025-09-18", "label": "Meals", "merchant": "CHQ", "text": "CHQ 760"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-09-25", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-09-25", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 8273"}
+{"account": "Travel", "amount": -11252, "business": "physio", "day": "2025-10-04", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 3599"}
+{"account": "Travel", "amount": -4669, "business": "physio", "day": "2025-10-17", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 2105"}
+{"account": "Travel", "amount": -8169, "business": "physio", "day": "2025-10-22", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL PREAUTH"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-10-25", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5850"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-10-26", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "VISA DEBIT BLUE SPRUCE INSURANCE ****8681"}
+{"account": "Travel", "amount": -10018, "business": "physio", "day": "2025-10-27", "label": "Travel", "merchant": "QUIKFUEL", "text": "POS PURCHASE QUIKFUEL #4229"}
+{"account": "Meals", "amount": -18624, "business": "physio", "day": "2025-10-29", "label": "Meals", "merchant": "ORCHID DINER", "text": "TAP *ORCHID DINER"}
+{"account": null, "amount": -131168, "business": "physio", "day": "2025-10-30", "label": "Meals", "merchant": "CHQ", "text": "CHQ 245"}
+{"account": "Clinic supplies", "amount": -10654, "business": "physio", "day": "2025-11-01", "label": "Clinic supplies", "merchant": "QUILL MEDICAL", "text": "TAP *QUILL MEDICAL"}
+{"account": "Travel", "amount": -9162, "business": "physio", "day": "2025-11-05", "label": "Travel", "merchant": "QUIKFUEL", "text": "QUIKFUEL 4913"}
+{"account": null, "amount": -146365, "business": "physio", "day": "2025-11-07", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 783"}
+{"account": "Office supplies", "amount": -19326, "business": "physio", "day": "2025-11-09", "label": "Office supplies", "merchant": "DUNE PRINT", "text": "TAP *DUNE PRINT"}
+{"account": "Travel", "amount": -8749, "business": "physio", "day": "2025-11-11", "label": "Travel", "merchant": "QUIKFUEL", "text": "VISA DEBIT QUIKFUEL ****4609"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-11-23", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "POS PURCHASE MONTHLY SERVICE FEE #2500"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-11-25", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 9660"}
+{"account": "Office supplies", "amount": -21360, "business": "physio", "day": "2025-11-28", "label": "Office supplies", "merchant": "LINDEN PRINT", "text": "TAP *LINDEN PRINT"}
+{"account": null, "amount": -142955, "business": "physio", "day": "2025-12-07", "label": "Owner draws", "merchant": "CHQ", "text": "CHQ 194"}
+{"account": null, "amount": -28318, "business": "physio", "day": "2025-12-17", "label": "Subcontractors", "merchant": "CHQ", "text": "CHQ 253"}
+{"account": "Bank fees", "amount": -1200, "business": "physio", "day": "2025-12-24", "label": "Bank fees", "merchant": "MONTHLY SERVICE FEE", "text": "MONTHLY SERVICE FEE 5215"}
+{"account": "Insurance", "amount": -21000, "business": "physio", "day": "2025-12-26", "label": "Insurance", "merchant": "BLUE SPRUCE INSURANCE", "text": "BLUE SPRUCE INSURANCE 9240"}
