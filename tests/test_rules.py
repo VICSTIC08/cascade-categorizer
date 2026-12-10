@@ -50,3 +50,14 @@ def test_a_rule_waits_for_a_person_without_auto_approve():
     assert book.match("QUIKFUEL") is None
     book.approve("QUIKFUEL", DAY + timedelta(days=20))
     assert book.match("QUIKFUEL") == "Fuel"
+
+
+def test_a_retired_rule_stops_answering_until_the_bookkeeper_moves_on():
+    book = RuleBook()
+    decide(book, ["Delivery"] * 3)
+    book.retire("QUIKFUEL", DAY + timedelta(days=20))
+    assert book.match("QUIKFUEL") is None
+    decide(book, ["Delivery"] * 3, start=DAY + timedelta(days=25))
+    assert book.match("QUIKFUEL") is None
+    decide(book, ["Owner draws"] * 3, start=DAY + timedelta(days=45))
+    assert book.match("QUIKFUEL") == "Owner draws"

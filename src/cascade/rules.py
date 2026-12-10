@@ -14,7 +14,7 @@ from datetime import date, timedelta
 class Rule:
     payee: str
     account: str
-    state: str  # suggested -> approved -> needs_review
+    state: str  # suggested -> approved -> needs_review, and retired when a person says so
     misses: list[date] = field(default_factory=list)
 
 
@@ -59,6 +59,12 @@ class RuleBook:
         rule = self.rules[payee]
         rule.state, rule.misses = "approved", []
         self._note(day, payee, "approved", rule.account)
+
+    def retire(self, payee: str, day: date) -> None:
+        """A person decides a rule is wrong. It stops answering and isn't suggested again for the same account."""
+        rule = self.rules[payee]
+        rule.state = "retired"
+        self._note(day, payee, "retired", rule.account)
 
     def _note(self, day: date, payee: str, event: str, account: str) -> None:
         self.log.append((day, payee, event, account))
