@@ -29,6 +29,7 @@ PARAMS = {
 }
 ROUNDS = 150
 VOCAB = 300
+MIN_LINES = 50  # below this the newest fifth is too small to fit a confidence map on
 
 
 def features(lines: list[Line], vocab: list[str]) -> np.ndarray:
@@ -71,6 +72,8 @@ def fit(lines: list[Line]) -> tuple[lgb.Booster, list[str], list[str]]:
     words = Counter(w for line in lines for w in set(payee(line.text).split()))
     vocab = sorted(w for w, n in words.most_common(VOCAB) if n >= 2)
     classes = sorted({line.label for line in lines})
+    if len(classes) < 2:
+        raise ValueError(f"every line is {classes}: a model needs at least two accounts to choose between")
     y = [classes.index(line.label) for line in lines]
     data = lgb.Dataset(features(lines, vocab), label=y, free_raw_data=False)
     return lgb.train({**PARAMS, "num_class": len(classes)}, data, num_boost_round=ROUNDS), vocab, classes
@@ -78,6 +81,8 @@ def fit(lines: list[Line]) -> tuple[lgb.Booster, list[str], list[str]]:
 
 def train(lines: list[Line]) -> Categorizer:
     """Fit on all but the newest fifth, then fit the confidence map and the threshold on that fifth."""
+    if len(lines) < MIN_LINES:
+        raise ValueError(f"need at least {MIN_LINES} labeled lines to train, got {len(lines)}")
     lines = sorted(lines, key=lambda line: line.day)
     cut = len(lines) - len(lines) // 5
     booster, vocab, classes = fit(lines[:cut])

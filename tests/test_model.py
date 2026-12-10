@@ -5,7 +5,7 @@ import pytest
 
 from cascade.cascade import suggest
 from cascade.data import generate
-from cascade.model import accuracy, promote, train
+from cascade.model import MIN_LINES, accuracy, promote, train
 from cascade.rules import RuleBook
 
 
@@ -49,3 +49,11 @@ def test_rules_answer_first_and_unsure_lines_go_to_a_person(physio):
     sources = {a.source for a, line in zip(answers, future, strict=True) if "LINENWORKS" in line.text}
     assert sources == {"rule"}
     assert {a.source for a in answers} == {"rule", "person"}
+
+
+def test_too_few_lines_or_one_account_is_refused(physio):
+    past, _ = physio
+    with pytest.raises(ValueError, match="at least"):
+        train(past[: MIN_LINES - 1])
+    with pytest.raises(ValueError, match="two accounts"):
+        train([replace(line, label="Laundry") for line in past[:200]])
