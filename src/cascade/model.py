@@ -74,6 +74,12 @@ class Categorizer:
         p = self.booster.predict(features([line], self.vocab))[0]
         return [(self.classes[i], float(self.map(p[i]))) for i in np.argsort(-p, kind="stable")[:k]]
 
+    def leans_on(self, k: int = 5) -> list[tuple[str, float]]:
+        """The features this model relies on most across all its trees, as a share of the total split gain."""
+        gain = self.booster.feature_importance(importance_type="gain")
+        names = [*BASE, *(f"word {w}" for w in self.vocab)]
+        return [(names[i], round(float(gain[i] / gain.sum()), 4)) for i in np.argsort(-gain, kind="stable")[:k]]
+
     def answer(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account and its calibrated confidence."""
         accounts, scores = self.raw(lines)

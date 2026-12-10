@@ -104,3 +104,12 @@ def test_new_features_mean_a_new_version(physio, monkeypatch):
     before = train(past).version
     monkeypatch.setattr("cascade.model.FEATURES", 2)
     assert train(past).version != before
+
+
+def test_a_model_says_what_it_leans_on(physio):
+    past, _ = physio
+    leans = train(past).leans_on(5)
+    assert len(leans) == 5
+    assert all(a[1] >= b[1] for a, b in zip(leans, leans[1:], strict=False))
+    assert 0 < sum(share for _, share in leans) <= 1
+    assert "money in" in dict(leans)  # income is the easiest call a bank line offers
