@@ -1,0 +1,298 @@
+{
+  "data": {
+    "lines": 2000,
+    "businesses": 3,
+    "seed": 2025,
+    "golden_sha256": "d491e9738083"
+  },
+  "newest": {
+    "cases": 399,
+    "no_right_answer": 0.0727,
+    "rules_only": {
+      "rule right": 0.7343,
+      "rule wrong": 0.0251,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2406
+    },
+    "rules_and_model": {
+      "rule right": 0.7343,
+      "rule wrong": 0.0251,
+      "model right": 0.1429,
+      "model wrong": 0.005,
+      "person": 0.0927
+    }
+  },
+  "new_merchants": {
+    "cases": 509,
+    "no_right_answer": 0.0806,
+    "rules_only": {
+      "rule right": 0.0,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 1.0
+    },
+    "rules_and_model": {
+      "rule right": 0.0,
+      "rule wrong": 0.0,
+      "model right": 0.2043,
+      "model wrong": 0.0354,
+      "person": 0.7603
+    }
+  },
+  "per_business_vs_pooled": {
+    "cases": 370,
+    "per_business": 0.9649,
+    "pooled": 0.9108
+  },
+  "latency": {
+    "rules": 500,
+    "rule_us_p50": 1.625,
+    "rule_us_p95": 1.875,
+    "model_ms_p50": 0.058,
+    "model_ms_p95": 0.068
+  },
+  "calibration": {
+    "ece_raw": 0.0641,
+    "ece_calibrated": 0.0316,
+    "at_chosen_bar": {
+      "coverage": 0.6942,
+      "precision": 0.9856
+    }
+  },
+  "replay": {
+    "retrains": 15,
+    "promoted": 13,
+    "rejected": 2,
+    "first_model_day": "2025-04-05",
+    "nov_dec": {
+      "rule right": 0.6986,
+      "rule wrong": 0.0145,
+      "model right": 0.1594,
+      "model wrong": 0.0058,
+      "person": 0.1217
+    },
+    "rules_approved": 67
+  },
+  "months": [
+    {
+      "month": 1,
+      "lines": 193,
+      "rule right": 0.3523,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.6477
+    },
+    {
+      "month": 2,
+      "lines": 150,
+      "rule right": 0.5133,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.4867
+    },
+    {
+      "month": 3,
+      "lines": 175,
+      "rule right": 0.5886,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.4114
+    },
+    {
+      "month": 4,
+      "lines": 162,
+      "rule right": 0.7099,
+      "rule wrong": 0.0062,
+      "model right": 0.0494,
+      "model wrong": 0.0,
+      "person": 0.2346
+    },
+    {
+      "month": 5,
+      "lines": 152,
+      "rule right": 0.75,
+      "rule wrong": 0.0132,
+      "model right": 0.125,
+      "model wrong": 0.0263,
+      "person": 0.0855
+    },
+    {
+      "month": 6,
+      "lines": 159,
+      "rule right": 0.6667,
+      "rule wrong": 0.0126,
+      "model right": 0.2264,
+      "model wrong": 0.0252,
+      "person": 0.0692
+    },
+    {
+      "month": 7,
+      "lines": 167,
+      "rule right": 0.7246,
+      "rule wrong": 0.012,
+      "model right": 0.1737,
+      "model wrong": 0.0359,
+      "person": 0.0539
+    },
+    {
+      "month": 8,
+      "lines": 159,
+      "rule right": 0.6918,
+      "rule wrong": 0.0377,
+      "model right": 0.1761,
+      "model wrong": 0.0063,
+      "person": 0.0881
+    },
+    {
+      "month": 9,
+      "lines": 170,
+      "rule right": 0.6941,
+      "rule wrong": 0.0059,
+      "model right": 0.2176,
+      "model wrong": 0.0176,
+      "person": 0.0647
+    },
+    {
+      "month": 10,
+      "lines": 168,
+      "rule right": 0.75,
+      "rule wrong": 0.0357,
+      "model right": 0.0833,
+      "model wrong": 0.0179,
+      "person": 0.1131
+    },
+    {
+      "month": 11,
+      "lines": 164,
+      "rule right": 0.7317,
+      "rule wrong": 0.0244,
+      "model right": 0.1341,
+      "model wrong": 0.0122,
+      "person": 0.0976
+    },
+    {
+      "month": 12,
+      "lines": 181,
+      "rule right": 0.6685,
+      "rule wrong": 0.0055,
+      "model right": 0.1823,
+      "model wrong": 0.0,
+      "person": 0.1436
+    }
+  ],
+  "months_rules_only": [
+    {
+      "month": 1,
+      "lines": 193,
+      "rule right": 0.3523,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.6477
+    },
+    {
+      "month": 2,
+      "lines": 150,
+      "rule right": 0.5133,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.4867
+    },
+    {
+      "month": 3,
+      "lines": 175,
+      "rule right": 0.5886,
+      "rule wrong": 0.0,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.4114
+    },
+    {
+      "month": 4,
+      "lines": 162,
+      "rule right": 0.7099,
+      "rule wrong": 0.0062,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.284
+    },
+    {
+      "month": 5,
+      "lines": 152,
+      "rule right": 0.75,
+      "rule wrong": 0.0132,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2368
+    },
+    {
+      "month": 6,
+      "lines": 159,
+      "rule right": 0.6667,
+      "rule wrong": 0.0126,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.3208
+    },
+    {
+      "month": 7,
+      "lines": 167,
+      "rule right": 0.7246,
+      "rule wrong": 0.012,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2635
+    },
+    {
+      "month": 8,
+      "lines": 159,
+      "rule right": 0.6918,
+      "rule wrong": 0.0377,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2704
+    },
+    {
+      "month": 9,
+      "lines": 170,
+      "rule right": 0.6941,
+      "rule wrong": 0.0059,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.3
+    },
+    {
+      "month": 10,
+      "lines": 168,
+      "rule right": 0.75,
+      "rule wrong": 0.0357,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2143
+    },
+    {
+      "month": 11,
+      "lines": 164,
+      "rule right": 0.7317,
+      "rule wrong": 0.0244,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.2439
+    },
+    {
+      "month": 12,
+      "lines": 181,
+      "rule right": 0.6685,
+      "rule wrong": 0.0055,
+      "model right": 0.0,
+      "model wrong": 0.0,
+      "person": 0.326
+    }
+  ]
+}
