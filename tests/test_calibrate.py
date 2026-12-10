@@ -136,3 +136,13 @@ def test_one_score_maps_to_a_plain_float_and_an_array_to_an_array():
     assert type(fitted(0.5)) is float
     assert type(fitted(np.float64(0.5))) is float
     assert fitted(np.array([0.5, 0.9])).shape == (2,)
+
+
+def test_settings_that_make_no_sense_are_refused():
+    conf, right = np.array([0.6, 0.9]), np.array([1.0, 1.0])
+    with pytest.raises(ValueError, match="bin"):
+        ece(conf, right, bins=0)
+    with pytest.raises(ValueError, match="between 0 and 1"):
+        ece(np.array([0.6, 1.2]), right)
+    with pytest.raises(ValueError, match="precision"):
+        pick_threshold(conf, right, precision=95)

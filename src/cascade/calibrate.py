@@ -68,6 +68,10 @@ def reliability(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> list[tup
     conf, right = np.asarray(conf, dtype=float), np.asarray(right, dtype=float)
     if not len(conf):
         raise ValueError("no answers to bin")
+    if bins < 1:
+        raise ValueError(f"need at least one bin, got {bins}")
+    if conf.min() < 0 or conf.max() > 1:
+        raise ValueError("confidences must be between 0 and 1")
     which = np.minimum((conf * bins).astype(int), bins - 1)
     n = np.bincount(which, minlength=bins)
     total = np.bincount(which, weights=conf, minlength=bins)
@@ -93,6 +97,8 @@ def pick_threshold(conf: np.ndarray, right: np.ndarray, precision: float = 0.95,
     """The lowest bar where the answers at or above it are still right `precision` of the time.
     Above 1 when no bar gets there, so the model answers nothing. One sorted pass, not one scan per score."""
     conf, right = np.asarray(conf, dtype=float), np.asarray(right, dtype=float)
+    if not 0 < precision <= 1:
+        raise ValueError(f"precision is a share of answers, between 0 and 1, got {precision}")
     order = np.argsort(-conf, kind="stable")
     c, r = conf[order], right[order]
     rate = np.cumsum(r) / np.arange(1, len(c) + 1)  # share right among the answers at or above c[i]
