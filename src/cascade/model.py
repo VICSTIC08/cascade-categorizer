@@ -31,6 +31,7 @@ PARAMS = {
 ROUNDS = 150
 VOCAB = 300
 BASE = ["amount", "money in", "day of month", "weekday"]  # the first four feature columns
+FEATURES = 1  # bump when features() changes, so an old model can't be mistaken for a new one
 MIN_LINES = 50  # below this the newest fifth is too small to fit a confidence map on
 
 
@@ -140,7 +141,7 @@ def promote(candidate: Categorizer, serving: Categorizer | None, gate: list[Line
 
 
 def _version(lines: list[Line]) -> str:
-    """Same lines and settings, same version: a hash of both."""
+    """Same lines, settings and features, same version: a hash of all three."""
     rows = [(line.day.isoformat(), line.text, line.amount, line.label) for line in lines]
-    blob = json.dumps([rows, PARAMS, ROUNDS, VOCAB], sort_keys=True).encode()
+    blob = json.dumps([rows, PARAMS, ROUNDS, VOCAB, FEATURES], sort_keys=True).encode()
     return hashlib.sha256(blob).hexdigest()[:12]

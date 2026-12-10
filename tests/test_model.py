@@ -97,3 +97,10 @@ def test_the_runners_up_come_after_the_answer(physio):
         ranked = model.ranked(line)
         assert len(ranked) == 3 and ranked[0] == (account, pytest.approx(c))
         assert ranked[0][1] >= ranked[1][1] >= ranked[2][1]
+
+
+def test_new_features_mean_a_new_version(physio, monkeypatch):
+    past, _ = physio
+    before = train(past).version
+    monkeypatch.setattr("cascade.model.FEATURES", 2)
+    assert train(past).version != before
