@@ -95,6 +95,8 @@ def train(lines: list[Line]) -> Categorizer:
 
 def accuracy(model: Categorizer, lines: list[Line]) -> float:
     """Top-1 accuracy against the bookkeeper's labels, the only answers a live system ever sees."""
+    if not lines:
+        raise ValueError("no lines to score: an empty gate would let any model through")
     accounts, _ = model.raw(lines)
     return float(np.mean([a == line.label for a, line in zip(accounts, lines, strict=True)]))
 

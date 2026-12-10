@@ -57,3 +57,10 @@ def test_too_few_lines_or_one_account_is_refused(physio):
         train(past[: MIN_LINES - 1])
     with pytest.raises(ValueError, match="two accounts"):
         train([replace(line, label="Laundry") for line in past[:200]])
+
+
+def test_an_empty_gate_is_refused(physio):
+    past, _ = physio
+    model = train(past)
+    with pytest.raises(ValueError, match="no lines"):
+        promote(model, model, [])
