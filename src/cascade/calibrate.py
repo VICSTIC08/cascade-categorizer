@@ -21,6 +21,11 @@ class Map:
 
 def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
     """Pool adjacent violators: sort by score, then merge neighbours until accuracy never goes down."""
+    scores, right = np.asarray(scores, dtype=float), np.asarray(right, dtype=float)
+    if scores.ndim != 1 or scores.shape != right.shape or not len(scores):
+        raise ValueError("need one right-or-wrong per score, and at least one score")
+    if not np.isin(right, (0.0, 1.0)).all():
+        raise ValueError("right must be 0 or 1 for every score")
     order = np.argsort(scores, kind="stable")
     blocks: list[list[float]] = []  # [sum right, count, sum score]
     for s, r in zip(scores[order], right[order], strict=True):

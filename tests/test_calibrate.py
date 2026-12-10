@@ -40,3 +40,17 @@ def test_pick_threshold_keeps_precision():
     bar = pick_threshold(conf, right, precision=0.95)
     assert bar == 0.9
     assert pick_threshold(conf, np.zeros(6)) > 1
+
+
+@pytest.mark.parametrize(
+    ("scores", "right"),
+    [([], []), ([0.5, 0.6], [1.0]), ([0.5, 0.6], [1.0, 0.5]), ([[0.5]], [[1.0]])],
+)
+def test_isotonic_refuses_inputs_it_cannot_fit(scores, right):
+    with pytest.raises(ValueError):
+        isotonic(np.array(scores), np.array(right))
+
+
+def test_isotonic_takes_plain_lists_and_booleans():
+    fitted = isotonic([0.2, 0.4, 0.6], [False, True, True])
+    assert fitted.y == (0.0, 1.0)
