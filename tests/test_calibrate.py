@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from cascade.calibrate import ece, isotonic, pick_threshold
+from cascade.calibrate import ece, isotonic, pick_threshold, reliability
 
 
 def test_isotonic_never_goes_down():
@@ -67,3 +67,17 @@ def test_a_score_of_zero_needs_no_extra_anchor():
     assert fitted.x == (0.0, 0.5)
     assert fitted(0.0) == 0.0
     assert fitted(0.25) == pytest.approx(0.5)
+
+
+def test_reliability_bins_match_a_slow_count():
+    rng = np.random.default_rng(1)
+    conf, right = rng.random(1000), (rng.random(1000) < 0.7).astype(float)
+    which = np.minimum((conf * 10).astype(int), 9)
+    slow = [(conf[which == b].mean(), right[which == b].mean(), (which == b).sum()) for b in range(10)]
+    for (c, a, n), (sc, sa, sn) in zip(reliability(conf, right), slow, strict=True):
+        assert (c, a, n) == (pytest.approx(sc), pytest.approx(sa), sn)
+
+
+def test_no_answers_is_an_error_not_a_zero():
+    with pytest.raises(ValueError):
+        ece(np.array([]), np.array([]))

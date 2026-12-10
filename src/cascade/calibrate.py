@@ -43,13 +43,15 @@ def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
 
 
 def reliability(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> list[tuple[float, float, int]]:
-    """(mean confidence, accuracy, count) for each non-empty bin of equal width."""
+    """(mean confidence, accuracy, count) for each non-empty bin of equal width, in one pass."""
+    conf, right = np.asarray(conf, dtype=float), np.asarray(right, dtype=float)
+    if not len(conf):
+        raise ValueError("no answers to bin")
     which = np.minimum((conf * bins).astype(int), bins - 1)
-    return [
-        (float(conf[which == b].mean()), float(right[which == b].mean()), int((which == b).sum()))
-        for b in range(bins)
-        if (which == b).any()
-    ]
+    n = np.bincount(which, minlength=bins)
+    total = np.bincount(which, weights=conf, minlength=bins)
+    hits = np.bincount(which, weights=right, minlength=bins)
+    return [(float(total[b] / n[b]), float(hits[b] / n[b]), int(n[b])) for b in range(bins) if n[b]]
 
 
 def ece(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> float:
