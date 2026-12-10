@@ -54,13 +54,17 @@ class Categorizer:
 
     def raw(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account for each line and the model's own score for it."""
-        p = self.booster.predict(features(lines, self.vocab))
-        return [self.classes[i] for i in p.argmax(1)], p.max(1)
+        return _top(self.booster, self.vocab, self.classes, lines)
 
     def answer(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account and its calibrated confidence."""
         accounts, scores = self.raw(lines)
         return accounts, self.map(scores)
+
+
+def _top(booster: lgb.Booster, vocab: list[str], classes: list[str], lines: list[Line]) -> tuple[list[str], np.ndarray]:
+    p = booster.predict(features(lines, vocab))
+    return [classes[i] for i in p.argmax(1)], p.max(1)
 
 
 def fit(lines: list[Line]) -> tuple[lgb.Booster, list[str], list[str]]:
@@ -77,13 +81,11 @@ def train(lines: list[Line]) -> Categorizer:
     lines = sorted(lines, key=lambda line: line.day)
     cut = len(lines) - len(lines) // 5
     booster, vocab, classes = fit(lines[:cut])
-    draft = Categorizer(booster, vocab, classes, Map((1.0,), (1.0,)), 1.0, "")
-    accounts, scores = draft.raw(lines[cut:])
-    right = np.array([a == line.label for a, line in zip(accounts, lines[cut:], strict=True)], dtype=float)
-    draft.map = isotonic(scores, right)
-    draft.threshold = pick_threshold(draft.map(scores), right)
-    draft.version = _version(lines)
-    return draft
+    held = lines[cut:]
+    accounts, scores = _top(booster, vocab, classes, held)
+    right = np.array([a == line.label for a, line in zip(accounts, held, strict=True)], dtype=float)
+    fitted = isotonic(scores, right)
+    return Categorizer(booster, vocab, classes, fitted, pick_threshold(fitted(scores), right), _version(lines))
 
 
 def accuracy(model: Categorizer, lines: list[Line]) -> float:
