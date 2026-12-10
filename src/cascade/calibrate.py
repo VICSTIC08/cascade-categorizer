@@ -20,6 +20,21 @@ class Map:
             return np.interp(raw, (0.0, *self.x), (0.0, *self.y))
         return np.interp(raw, self.x, self.y)
 
+    def to_dict(self) -> dict[str, list[float]]:
+        return {"x": list(self.x), "y": list(self.y)}
+
+    @classmethod
+    def from_dict(cls, saved: dict) -> Map:
+        """Read a saved map, refusing one that could not have come from isotonic()."""
+        x, y = tuple(float(v) for v in saved["x"]), tuple(float(v) for v in saved["y"])
+        if not x or len(x) != len(y):
+            raise ValueError("a map needs the same number of scores and accuracies, at least one")
+        if any(a >= b for a, b in zip(x, x[1:], strict=False)) or any(a >= b for a, b in zip(y, y[1:], strict=False)):
+            raise ValueError("a map's scores and accuracies must both go up at every point")
+        if not all(0 <= v <= 1 for v in x + y):
+            raise ValueError("a map lives between 0 and 1")
+        return cls(x, y)
+
 
 def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
     """Pool adjacent violators: sort by score, then merge neighbours until accuracy never goes down."""

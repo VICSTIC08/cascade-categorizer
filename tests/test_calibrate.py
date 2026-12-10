@@ -1,7 +1,9 @@
+import json
+
 import numpy as np
 import pytest
 
-from cascade.calibrate import ece, isotonic, pick_threshold, reliability
+from cascade.calibrate import Map, ece, isotonic, pick_threshold, reliability
 
 
 def test_isotonic_never_goes_down():
@@ -92,3 +94,20 @@ def test_pick_threshold_matches_trying_every_bar(seed):
         passing = [t for t in set(conf.tolist()) if right[conf >= t].mean() >= precision]
         slow = max(min(passing), 0.5) if passing else 1.01
         assert pick_threshold(conf, right, precision) == slow
+
+
+def test_a_map_survives_a_round_trip_through_json():
+    rng = np.random.default_rng(2)
+    scores = rng.random(300)
+    fitted = isotonic(scores, (rng.random(300) < scores).astype(float))
+    again = Map.from_dict(json.loads(json.dumps(fitted.to_dict())))
+    assert again == fitted
+
+
+@pytest.mark.parametrize(
+    "saved",
+    [{"x": [], "y": []}, {"x": [0.2, 0.4], "y": [0.5]}, {"x": [0.4, 0.2], "y": [0.1, 0.5]}, {"x": [0.2], "y": [1.5]}],
+)
+def test_a_broken_map_is_refused(saved):
+    with pytest.raises(ValueError):
+        Map.from_dict(saved)
