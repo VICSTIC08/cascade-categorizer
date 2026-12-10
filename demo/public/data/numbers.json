@@ -48,10 +48,10 @@
   },
   "latency": {
     "rules": 500,
-    "rule_us_p50": 1.625,
-    "rule_us_p95": 1.875,
-    "model_ms_p50": 0.058,
-    "model_ms_p95": 0.068
+    "rule_us_p50": 1.666,
+    "rule_us_p95": 1.75,
+    "model_ms_p50": 0.057,
+    "model_ms_p95": 0.063
   },
   "calibration": {
     "ece_raw": 0.0641,

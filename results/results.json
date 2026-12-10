@@ -5,6 +5,12 @@
     "seed": 2025,
     "golden_sha256": "d491e9738083"
   },
+  "environment": {
+    "python": "3.13.18",
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.5",
+    "system": "Linux aarch64"
+  },
   "newest": {
     "cases": 399,
     "no_right_answer": 0.0727,
@@ -45,6 +51,8 @@
     "cases": 399,
     "ece_raw": 0.0641,
     "ece_calibrated": 0.0316,
+    "brier_raw": 0.0689,
+    "brier_calibrated": 0.0626,
     "reliability_raw": [
       [
         0.3584,
@@ -521,6 +529,74 @@
     "landscaping": 0.8629,
     "physio": 0.7123
   },
+  "leans_on": {
+    "cafe": [
+      [
+        "money in",
+        0.267
+      ],
+      [
+        "word QUIKFUEL",
+        0.1026
+      ],
+      [
+        "amount",
+        0.0889
+      ],
+      [
+        "word HARDWARE",
+        0.0543
+      ],
+      [
+        "day of month",
+        0.0484
+      ]
+    ],
+    "landscaping": [
+      [
+        "money in",
+        0.1638
+      ],
+      [
+        "word QUIKFUEL",
+        0.1253
+      ],
+      [
+        "word EQUIPMENT",
+        0.0723
+      ],
+      [
+        "word PRINT",
+        0.0672
+      ],
+      [
+        "amount",
+        0.062
+      ]
+    ],
+    "physio": [
+      [
+        "money in",
+        0.2566
+      ],
+      [
+        "amount",
+        0.0817
+      ],
+      [
+        "word LINENWORKS",
+        0.069
+      ],
+      [
+        "word QUIKFUEL",
+        0.0617
+      ],
+      [
+        "word DINER",
+        0.0495
+      ]
+    ]
+  },
   "per_business_vs_pooled": {
     "cases": 370,
     "per_business": 0.9649,
@@ -528,10 +604,10 @@
   },
   "latency": {
     "rules": 500,
-    "rule_us_p50": 1.625,
-    "rule_us_p95": 1.875,
-    "model_ms_p50": 0.058,
-    "model_ms_p95": 0.068
+    "rule_us_p50": 1.666,
+    "rule_us_p95": 1.75,
+    "model_ms_p50": 0.057,
+    "model_ms_p95": 0.063
   },
   "lifecycle": {
     "business": "cafe",
