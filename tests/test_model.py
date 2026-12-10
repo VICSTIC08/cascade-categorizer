@@ -87,3 +87,13 @@ def test_a_saved_model_answers_exactly_like_the_original(physio, tmp_path):
     again, conf_again = loaded.answer(future)
     assert again == accounts
     np.testing.assert_allclose(conf_again, conf, rtol=0, atol=1e-12)
+
+
+def test_the_runners_up_come_after_the_answer(physio):
+    past, future = physio
+    model = train(past)
+    accounts, confidence = model.answer(future[:30])
+    for line, account, c in zip(future[:30], accounts, confidence, strict=True):
+        ranked = model.ranked(line)
+        assert len(ranked) == 3 and ranked[0] == (account, pytest.approx(c))
+        assert ranked[0][1] >= ranked[1][1] >= ranked[2][1]

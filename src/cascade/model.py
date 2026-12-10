@@ -68,6 +68,11 @@ class Categorizer:
         names = [*BASE, *(f"word {w}" for w in self.vocab)]
         return [(names[i], round(float(mine[i]), 3)) for i in np.argsort(-np.abs(mine))[:top]]
 
+    def ranked(self, line: Line, k: int = 3) -> list[tuple[str, float]]:
+        """The k likeliest accounts for one line, best first, each with its calibrated confidence."""
+        p = self.booster.predict(features([line], self.vocab))[0]
+        return [(self.classes[i], float(self.map(p[i]))) for i in np.argsort(-p, kind="stable")[:k]]
+
     def answer(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account and its calibrated confidence."""
         accounts, scores = self.raw(lines)
