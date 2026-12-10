@@ -40,6 +40,9 @@ def year(r: dict) -> None:
     style(ax)
 
     ax.fill_between(x, rules, full, color=BLUE, alpha=0.08, linewidth=0)
+    july = 6  # label the shaded gap where it is wide
+    gap = (rules[july] + full[july]) / 2
+    ax.text(x[july], gap, "what the model adds", color=BLUE, fontsize=9, ha="center", va="center")
     for values, color, marker, name in ((full, BLUE, "o", "rules + model"), (rules, ORANGE, "s", "rules only")):
         ax.plot(x, values, color=color, marker=marker, linewidth=2.2, markersize=5.5, markeredgecolor="white")
         ax.text(12.25, values[-1], f"{name}  {values[-1]:.0%}", color=color, fontsize=9.5, va="center")
@@ -47,11 +50,11 @@ def year(r: dict) -> None:
     first = date.fromisoformat(r["replay"]["first_model_day"])
     at = first.month + (first.day - 1) / 31
     ax.axvline(at, color=MUTED, linewidth=1, linestyle=":")
-    ax.text(at + 0.12, 0.27, f"first model\n{first:%b %-d}".lower(), color=MUTED, fontsize=8.5)
+    ax.text(at + 0.12, 0.34, f"first model\n{first:%b %-d}".lower(), color=MUTED, fontsize=8.5)
 
     ax.set_xticks(x, [date(2025, m, 1).strftime("%b").lower() for m in x])
     ax.set_xlim(0.7, 12.3)
-    ax.set_ylim(0.2, 1.0)
+    ax.set_ylim(0.3, 1.0)
     ax.yaxis.set_major_formatter(PercentFormatter(1.0))
     ax.set_title("Lines filled in correctly, month by month", loc="left", color=INK, fontsize=12, pad=10)
     fig.text(
@@ -69,7 +72,7 @@ def year(r: dict) -> None:
 def calibration(r: dict) -> None:
     """Confidence against accuracy for four bands of raw score, before and after the map."""
     cal = r["calibration"]
-    fig, ax = plt.subplots(figsize=(6.2, 5.0), dpi=200)
+    fig, ax = plt.subplots(figsize=(6.6, 5.0), dpi=200)
     style(ax)
 
     ax.plot([0.3, 1.0], [0.3, 1.0], "--", color=MUTED, linewidth=1)
@@ -85,15 +88,15 @@ def calibration(r: dict) -> None:
         ax.text(
             b["mapped"] - 0.025,
             b["right"] + lift,
-            f"{b['lines']} lines",
+            f"score {b['band']}, {b['lines']} lines",
             color=MUTED,
             fontsize=8,
             ha="right",
             va="center",
         )
     for key, color, marker, name in (
-        ("says", ORANGE, "o", f"what the model says (ECE {cal['ece_raw']:.1%})"),
-        ("mapped", BLUE, "s", f"after the isotonic map (ECE {cal['ece_calibrated']:.1%})"),
+        ("says", ORANGE, "o", f"what the model says: ECE {cal['ece_raw']:.1%}, Brier {cal['brier_raw']:.3f}"),
+        ("mapped", BLUE, "s", f"after the map: ECE {cal['ece_calibrated']:.1%}, Brier {cal['brier_calibrated']:.3f}"),
     ):
         ax.plot(
             [b[key] for b in cal["bands"]],
@@ -106,13 +109,13 @@ def calibration(r: dict) -> None:
             label=name,
         )
 
-    ax.set_xlim(0.3, 1.03)
+    ax.set_xlim(0.25, 1.03)
     ax.set_ylim(0.25, 1.07)
     ax.xaxis.set_major_formatter(PercentFormatter(1.0))
     ax.yaxis.set_major_formatter(PercentFormatter(1.0))
     ax.set_xlabel("Confidence", color=MUTED, fontsize=9.5)
     ax.set_ylabel("How often it's right", color=MUTED, fontsize=9.5)
-    ax.legend(frameon=False, fontsize=9, labelcolor=INK, loc="lower right")
+    ax.legend(frameon=False, fontsize=9, labelcolor=INK, loc="upper left")
     ax.set_title("Below the line = too sure", loc="left", color=INK, fontsize=12, pad=10)
     fig.tight_layout()
     fig.savefig(FIGURES / "calibration.png")
