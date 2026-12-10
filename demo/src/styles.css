@@ -1,0 +1,100 @@
+:root {
+  --ink: #1f1f1e;
+  --muted: #6b6a64;
+  --line: #ececea;
+  --blue: #257de0;
+  font-family: Inter, system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 500;
+  margin: 4px 0 12px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 56px 0 8px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.stat .big {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  padding: 6px 10px;
+}
+
+button.on {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+input[type="range"] {
+  flex: 1;
+  border: 0;
+  padding: 0;
+}
+
+.lanes {
+  width: 100%;
+  height: 280px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.steps li {
+  margin: 10px 0;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 160px 1fr 220px;
+  align-items: center;
+  gap: 8px;
+}
+
+footer {
+  margin-top: 64px;
+}
