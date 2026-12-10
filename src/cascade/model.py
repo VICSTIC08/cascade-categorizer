@@ -29,6 +29,7 @@ PARAMS = {
 }
 ROUNDS = 150
 VOCAB = 300
+BASE = ["amount", "money in", "day of month", "weekday"]  # the first four feature columns
 MIN_LINES = 50  # below this the newest fifth is too small to fit a confidence map on
 
 
@@ -56,6 +57,15 @@ class Categorizer:
     def raw(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account for each line and the model's own score for it."""
         return _top(self.booster, self.vocab, self.classes, lines)
+
+    def explain(self, line: Line, top: int = 3) -> list[tuple[str, float]]:
+        """The features that moved this line's top account the most, from LightGBM's SHAP values."""
+        x = features([line], self.vocab)
+        k = int(self.booster.predict(x).argmax(1)[0])
+        width = x.shape[1] + 1  # per account: one value per feature, then the bias
+        mine = self.booster.predict(x, pred_contrib=True)[0][k * width : (k + 1) * width - 1]
+        names = [*BASE, *(f"word {w}" for w in self.vocab)]
+        return [(names[i], round(float(mine[i]), 3)) for i in np.argsort(-np.abs(mine))[:top]]
 
     def answer(self, lines: list[Line]) -> tuple[list[str], np.ndarray]:
         """The top account and its calibrated confidence."""

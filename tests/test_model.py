@@ -64,3 +64,13 @@ def test_an_empty_gate_is_refused(physio):
     model = train(past)
     with pytest.raises(ValueError, match="no lines"):
         promote(model, model, [])
+
+
+def test_an_answer_names_the_features_behind_it(physio):
+    past, future = physio
+    model = train(past)
+    line = next(line for line in future if "LINENWORKS" in line.text)
+    reasons = model.explain(line)
+    assert len(reasons) == 3
+    assert reasons[0][0] == "word LINENWORKS"
+    assert abs(reasons[0][1]) >= abs(reasons[1][1]) >= abs(reasons[2][1])
