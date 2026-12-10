@@ -74,6 +74,15 @@ def ece(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> float:
     return sum(n * abs(c - a) for c, a, n in reliability(conf, right, bins)) / len(conf)
 
 
+def brier(conf: np.ndarray, right: np.ndarray) -> float:
+    """Mean squared gap between each confidence and what happened (1 right, 0 wrong). Unlike ECE it has no bins,
+    and it rewards being sure and right, not only honest."""
+    conf, right = np.asarray(conf, dtype=float), np.asarray(right, dtype=float)
+    if not len(conf):
+        raise ValueError("no answers to score")
+    return float(np.mean((conf - right) ** 2))
+
+
 def pick_threshold(conf: np.ndarray, right: np.ndarray, precision: float = 0.95, floor: float = 0.5) -> float:
     """The lowest bar where the answers at or above it are still right `precision` of the time.
     Above 1 when no bar gets there, so the model answers nothing. One sorted pass, not one scan per score."""

@@ -3,7 +3,7 @@ import json
 import numpy as np
 import pytest
 
-from cascade.calibrate import Map, ece, isotonic, pick_threshold, reliability
+from cascade.calibrate import Map, brier, ece, isotonic, pick_threshold, reliability
 
 
 def test_isotonic_never_goes_down():
@@ -111,3 +111,21 @@ def test_a_map_survives_a_round_trip_through_json():
 def test_a_broken_map_is_refused(saved):
     with pytest.raises(ValueError):
         Map.from_dict(saved)
+
+
+def test_brier_rewards_sure_and_right_answers():
+    right = np.array([1.0, 1.0, 0.0, 1.0])
+    assert brier(right, right) == 0.0
+    assert brier(np.full(4, 0.75), right) == pytest.approx(0.1875)
+    assert brier(np.full(4, 0.75), right) < brier(np.full(4, 0.5), right)
+    with pytest.raises(ValueError):
+        brier(np.array([]), np.array([]))
+
+
+def test_the_map_lowers_brier_on_overconfident_scores():
+    rng = np.random.default_rng(3)
+    true = rng.random(2000)
+    right = (rng.random(2000) < true).astype(float)
+    said = np.sqrt(true)  # always surer than it should be
+    fitted = isotonic(said[:1000], right[:1000])
+    assert brier(fitted(said[1000:]), right[1000:]) < brier(said[1000:], right[1000:])
