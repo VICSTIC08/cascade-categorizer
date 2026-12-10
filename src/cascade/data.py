@@ -117,7 +117,8 @@ def _feed_text(name: str, rng: random.Random) -> str:
 def _days(per_year: int, rng: random.Random) -> list[date]:
     if per_year == 12:
         day = rng.randint(1, 26)
-        return [date(2025, m, day) + timedelta(days=rng.randint(-1, 2)) for m in range(1, 13)]
+        # A bill due on the 1st can land a day early; keep it in the year instead of sliding into 2024.
+        return [max(YEAR, date(2025, m, day) + timedelta(days=rng.randint(-1, 2))) for m in range(1, 13)]
     return [_any_day(rng) for _ in range(per_year)]
 
 
