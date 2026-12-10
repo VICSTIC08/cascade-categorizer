@@ -41,3 +41,15 @@ def test_a_folder_that_was_never_recorded_is_refused(tmp_path):
     (tmp_path / "v1" / "cases.jsonl").write_text("{}\n")
     with pytest.raises(GoldenSetChanged, match="no recorded hash"):
         load(tmp_path / "v1")
+
+
+def test_a_renamed_or_extra_file_breaks_the_hash(tmp_path):
+    record(tmp_path / "v1", {"cases": generate()[:20]})
+    (tmp_path / "v1" / "cases.jsonl").rename(tmp_path / "v1" / "other.jsonl")
+    with pytest.raises(GoldenSetChanged):
+        load(tmp_path / "v1")
+
+    record(tmp_path / "v2", {"cases": generate()[:20]})
+    (tmp_path / "v2" / "more.jsonl").write_text("")
+    with pytest.raises(GoldenSetChanged):
+        load(tmp_path / "v2")
