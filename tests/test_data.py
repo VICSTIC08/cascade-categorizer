@@ -15,3 +15,17 @@ def test_every_answer_and_label_is_in_the_business_chart():
 
 def test_each_business_has_its_own_chart():
     assert len({tuple(chart(b)) for b in BUSINESSES}) == len(BUSINESSES)
+
+
+def test_money_in_is_positive_and_only_unreadable_lines_have_no_answer():
+    lines = generate()
+    for line in lines:
+        assert (line.amount > 0) == (line.account == "Sales"), line
+        unreadable = line.text.startswith(("E-TFR TO", "CHQ", "ATM"))
+        assert (line.account is None) == unreadable, line
+
+
+def test_the_bookkeeper_slips_about_3_percent_of_the_time():
+    lines = [line for line in generate() if line.account is not None]
+    slips = sum(line.label != line.account for line in lines) / len(lines)
+    assert 0.015 < slips < 0.045
