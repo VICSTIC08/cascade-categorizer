@@ -16,7 +16,9 @@ class Map:
 
     def __call__(self, raw: np.ndarray | float) -> np.ndarray:
         # Anchored at (0, 0) so a score lower than anything seen in validation never reads as sure.
-        return np.interp(raw, (0.0, *self.x), (0.0, *self.y))
+        if self.x[0] > 0:
+            return np.interp(raw, (0.0, *self.x), (0.0, *self.y))
+        return np.interp(raw, self.x, self.y)
 
 
 def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
@@ -26,10 +28,12 @@ def isotonic(scores: np.ndarray, right: np.ndarray) -> Map:
         raise ValueError("need one right-or-wrong per score, and at least one score")
     if not np.isin(right, (0.0, 1.0)).all():
         raise ValueError("right must be 0 or 1 for every score")
-    order = np.argsort(scores, kind="stable")
+    # Equal scores start in one block, so the map never has two points at the same score.
+    unique, which, counts = np.unique(scores, return_inverse=True, return_counts=True)
+    hits = np.bincount(which, weights=right)
     blocks: list[list[float]] = []  # [sum right, count, sum score]
-    for s, r in zip(scores[order], right[order], strict=True):
-        blocks.append([float(r), 1.0, float(s)])
+    for s, h, n in zip(unique, hits, counts, strict=True):
+        blocks.append([float(h), float(n), float(s) * n])
         while len(blocks) > 1 and blocks[-2][0] / blocks[-2][1] >= blocks[-1][0] / blocks[-1][1]:
             hits, n, total = blocks.pop()
             blocks[-1][0] += hits

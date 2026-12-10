@@ -54,3 +54,16 @@ def test_isotonic_refuses_inputs_it_cannot_fit(scores, right):
 def test_isotonic_takes_plain_lists_and_booleans():
     fitted = isotonic([0.2, 0.4, 0.6], [False, True, True])
     assert fitted.y == (0.0, 1.0)
+
+
+def test_tied_scores_share_one_point():
+    fitted = isotonic(np.array([0.5, 0.9, 0.9, 0.9]), np.array([0.0, 1.0, 0.0, 1.0]))
+    assert fitted.x == (0.5, 0.9)
+    assert fitted(0.9) == pytest.approx(2 / 3)
+
+
+def test_a_score_of_zero_needs_no_extra_anchor():
+    fitted = isotonic(np.array([0.0, 0.0, 0.5]), np.array([0.0, 0.0, 1.0]))
+    assert fitted.x == (0.0, 0.5)
+    assert fitted(0.0) == 0.0
+    assert fitted(0.25) == pytest.approx(0.5)
