@@ -6,12 +6,14 @@ Usage: uv run python scripts/run.py
 from __future__ import annotations
 
 import json
+import platform
 import statistics
 import time
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
+import lightgbm as lgb
 import numpy as np
 
 from cascade import calibrate, golden
@@ -217,6 +219,16 @@ def lifecycle(book: RuleBook, name: str = "QUIKFUEL") -> dict:
     }
 
 
+def environment() -> dict[str, str]:
+    """Where these numbers came from: timings depend on the machine, and scores can shift between library versions."""
+    return {
+        "python": platform.python_version(),
+        "lightgbm": lgb.__version__,
+        "numpy": np.__version__,
+        "system": f"{platform.system()} {platform.machine()}",
+    }
+
+
 def main() -> None:
     lines = generate(SEED)
     tests, trains = golden.held_out(lines)
@@ -233,6 +245,7 @@ def main() -> None:
     rules_only = replay(lines, use_model=False)
     results = {
         "data": {"lines": len(lines), "businesses": 3, "seed": SEED, "golden_sha256": digest[:12]},
+        "environment": environment(),
         "newest": newest,
         "new_merchants": new_merchants,
         "calibration": calibration(scored),
