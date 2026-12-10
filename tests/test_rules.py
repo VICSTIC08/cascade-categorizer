@@ -1,5 +1,7 @@
 from datetime import date, timedelta
 
+import pytest
+
 from cascade.rules import RuleBook
 
 DAY = date(2025, 3, 1)
@@ -61,3 +63,22 @@ def test_a_retired_rule_stops_answering_until_the_bookkeeper_moves_on():
     assert book.match("QUIKFUEL") is None
     decide(book, ["Owner draws"] * 3, start=DAY + timedelta(days=45))
     assert book.match("QUIKFUEL") == "Owner draws"
+
+
+def test_approving_or_retiring_a_missing_rule_says_so():
+    book = RuleBook()
+    with pytest.raises(ValueError, match="no rule for QUIKFUEL"):
+        book.approve("QUIKFUEL", DAY)
+    with pytest.raises(ValueError, match="no rule for QUIKFUEL"):
+        book.retire("QUIKFUEL", DAY)
+
+
+def test_a_flagged_rule_can_be_approved_again_but_a_live_one_cannot():
+    book = RuleBook()
+    decide(book, ["Delivery"] * 3)
+    with pytest.raises(ValueError, match="is approved"):
+        book.approve("QUIKFUEL", DAY + timedelta(days=15))
+    decide(book, ["Owner draws"] * 2, start=DAY + timedelta(days=20))
+    book.approve("QUIKFUEL", DAY + timedelta(days=30))
+    assert book.match("QUIKFUEL") == "Delivery"
+    assert book.rules["QUIKFUEL"].misses == []

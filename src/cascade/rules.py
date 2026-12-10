@@ -56,15 +56,23 @@ class RuleBook:
                     self.approve(payee, day)
 
     def approve(self, payee: str, day: date) -> None:
-        rule = self.rules[payee]
+        """Turn a suggested rule on, or turn a flagged one back on after a person has checked it."""
+        rule = self._rule(payee)
+        if rule.state not in ("suggested", "needs_review"):
+            raise ValueError(f"the rule for {payee} is {rule.state}; only a suggested or flagged rule can be approved")
         rule.state, rule.misses = "approved", []
         self._note(day, payee, "approved", rule.account)
 
     def retire(self, payee: str, day: date) -> None:
         """A person decides a rule is wrong. It stops answering and isn't suggested again for the same account."""
-        rule = self.rules[payee]
+        rule = self._rule(payee)
         rule.state = "retired"
         self._note(day, payee, "retired", rule.account)
+
+    def _rule(self, payee: str) -> Rule:
+        if payee not in self.rules:
+            raise ValueError(f"no rule for {payee}")
+        return self.rules[payee]
 
     def _note(self, day: date, payee: str, event: str, account: str) -> None:
         self.log.append((day, payee, event, account))
