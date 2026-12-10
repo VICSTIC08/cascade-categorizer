@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from typing import overload
 
 import numpy as np
 
@@ -14,11 +15,16 @@ class Map:
     x: tuple[float, ...]
     y: tuple[float, ...]
 
-    def __call__(self, raw: np.ndarray | float) -> np.ndarray:
+    @overload
+    def __call__(self, raw: float) -> float: ...
+    @overload
+    def __call__(self, raw: np.ndarray) -> np.ndarray: ...
+    def __call__(self, raw: np.ndarray | float) -> np.ndarray | float:
+        """One score in, one float out; an array in, an array out."""
         # Anchored at (0, 0) so a score lower than anything seen in validation never reads as sure.
-        if self.x[0] > 0:
-            return np.interp(raw, (0.0, *self.x), (0.0, *self.y))
-        return np.interp(raw, self.x, self.y)
+        x, y = ((0.0, *self.x), (0.0, *self.y)) if self.x[0] > 0 else (self.x, self.y)
+        mapped = np.interp(raw, x, y)
+        return float(mapped) if np.ndim(raw) == 0 else mapped
 
     def to_dict(self) -> dict[str, list[float]]:
         return {"x": list(self.x), "y": list(self.y)}

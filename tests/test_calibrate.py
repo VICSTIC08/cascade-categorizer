@@ -129,3 +129,10 @@ def test_the_map_lowers_brier_on_overconfident_scores():
     said = np.sqrt(true)  # always surer than it should be
     fitted = isotonic(said[:1000], right[:1000])
     assert brier(fitted(said[1000:]), right[1000:]) < brier(said[1000:], right[1000:])
+
+
+def test_one_score_maps_to_a_plain_float_and_an_array_to_an_array():
+    fitted = isotonic(np.array([0.2, 0.4, 0.6, 0.8]), np.array([0.0, 1.0, 0.0, 1.0]))
+    assert type(fitted(0.5)) is float
+    assert type(fitted(np.float64(0.5))) is float
+    assert fitted(np.array([0.5, 0.9])).shape == (2,)
