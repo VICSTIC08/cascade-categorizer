@@ -134,20 +134,20 @@ def _line(rng, business, accounts, day, text, cents, merchant, truth) -> Line:
     return Line(business, day, text, cents, merchant, truth, label)
 
 
+def chart(business: str) -> list[str]:
+    """Every account a business's lines can be put in: its merchants' accounts, its shops', and the guesses."""
+    fixed = {m.account for m in BUSINESSES[business] if isinstance(m.account, str)}
+    switched = {"Delivery", "Owner draws"} if business == "cafe" else set()  # the café's fuel card, before and after
+    return sorted(fixed | set(SHOPS[business].values()) | set(UNSURE) | switched)
+
+
 def generate(seed: int = 2025) -> list[Line]:
     """Every line of the year for all three businesses, oldest first. Same seed, same lines."""
     rng = random.Random(seed)
     lines: list[Line] = []
 
     for business, merchants in BUSINESSES.items():
-        accounts = sorted(
-            {m.account for m in merchants if isinstance(m.account, str)}
-            | set(SHOPS[business].values())
-            | set(UNSURE)
-            | ({"Delivery"} if business == "cafe" else set())
-        )
-
-        add = partial(_line, rng, business, accounts)
+        add = partial(_line, rng, business, chart(business))
 
         for m in merchants:
             for day in _days(m.per_year, rng):
