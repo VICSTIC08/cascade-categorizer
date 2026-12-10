@@ -53,6 +53,8 @@ def record(folder: Path, sets: dict[str, list[Line]]) -> str:
 
 def load(folder: Path) -> dict[str, list[Line]]:
     """Read a recorded set, refusing it if any byte changed since it was recorded."""
+    if not (folder / "sha256").exists():
+        raise GoldenSetChanged(f"{folder} has no recorded hash: record it with golden.record() first")
     if _digest(folder) != (folder / "sha256").read_text().strip():
         raise GoldenSetChanged(f"{folder} no longer matches its recorded hash")
     sets = {}

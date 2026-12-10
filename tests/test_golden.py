@@ -34,3 +34,10 @@ def test_the_generator_is_deterministic():
 def test_golden_v1_is_still_what_the_generator_makes():
     recorded = load(Path(__file__).resolve().parents[1] / "golden" / "v1")
     assert recorded == held_out(generate(2025))[0]
+
+
+def test_a_folder_that_was_never_recorded_is_refused(tmp_path):
+    (tmp_path / "v1").mkdir()
+    (tmp_path / "v1" / "cases.jsonl").write_text("{}\n")
+    with pytest.raises(GoldenSetChanged, match="no recorded hash"):
+        load(tmp_path / "v1")
