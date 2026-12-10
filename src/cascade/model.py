@@ -7,6 +7,7 @@ import json
 import math
 from collections import Counter
 from dataclasses import dataclass
+from pathlib import Path
 
 import lightgbm as lgb
 import numpy as np
@@ -71,6 +72,23 @@ class Categorizer:
         """The top account and its calibrated confidence."""
         accounts, scores = self.raw(lines)
         return accounts, self.map(scores)
+
+    def save(self, folder: Path) -> None:
+        """The trees as LightGBM's own text format, everything else as JSON beside them."""
+        folder.mkdir(parents=True, exist_ok=True)
+        self.booster.save_model(str(folder / "model.txt"))
+        meta = {"version": self.version, "vocab": self.vocab, "classes": self.classes, "threshold": self.threshold}
+        (folder / "meta.json").write_text(json.dumps({**meta, "map": self.map.to_dict()}, indent=2) + "\n")
+
+    @classmethod
+    def load(cls, folder: Path) -> Categorizer:
+        meta = json.loads((folder / "meta.json").read_text())
+        booster = lgb.Booster(model_file=str(folder / "model.txt"))
+        if booster.num_feature() != len(BASE) + len(meta["vocab"]):
+            raise ValueError(f"{folder}: the model and its word list don't match")
+        return cls(
+            booster, meta["vocab"], meta["classes"], Map.from_dict(meta["map"]), meta["threshold"], meta["version"]
+        )
 
 
 def _top(booster: lgb.Booster, vocab: list[str], classes: list[str], lines: list[Line]) -> tuple[list[str], np.ndarray]:

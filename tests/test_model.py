@@ -1,11 +1,12 @@
 import random
 from dataclasses import replace
 
+import numpy as np
 import pytest
 
 from cascade.cascade import suggest
 from cascade.data import generate
-from cascade.model import MIN_LINES, accuracy, promote, train
+from cascade.model import MIN_LINES, Categorizer, accuracy, promote, train
 from cascade.rules import RuleBook
 
 
@@ -74,3 +75,15 @@ def test_an_answer_names_the_features_behind_it(physio):
     assert len(reasons) == 3
     assert reasons[0][0] == "word LINENWORKS"
     assert abs(reasons[0][1]) >= abs(reasons[1][1]) >= abs(reasons[2][1])
+
+
+def test_a_saved_model_answers_exactly_like_the_original(physio, tmp_path):
+    past, future = physio
+    model = train(past)
+    model.save(tmp_path / "physio")
+    loaded = Categorizer.load(tmp_path / "physio")
+    assert (loaded.version, loaded.threshold, loaded.map) == (model.version, model.threshold, model.map)
+    accounts, conf = model.answer(future)
+    again, conf_again = loaded.answer(future)
+    assert again == accounts
+    np.testing.assert_allclose(conf_again, conf, rtol=0, atol=1e-12)
