@@ -61,6 +61,11 @@ def ece(conf: np.ndarray, right: np.ndarray, bins: int = 10) -> float:
 
 def pick_threshold(conf: np.ndarray, right: np.ndarray, precision: float = 0.95, floor: float = 0.5) -> float:
     """The lowest bar where the answers at or above it are still right `precision` of the time.
-    Above 1 when no bar gets there, so the model answers nothing."""
-    passing = [t for t in set(conf.tolist()) if right[conf >= t].mean() >= precision]
-    return max(min(passing), floor) if passing else 1.01
+    Above 1 when no bar gets there, so the model answers nothing. One sorted pass, not one scan per score."""
+    conf, right = np.asarray(conf, dtype=float), np.asarray(right, dtype=float)
+    order = np.argsort(-conf, kind="stable")
+    c, r = conf[order], right[order]
+    rate = np.cumsum(r) / np.arange(1, len(c) + 1)  # share right among the answers at or above c[i]
+    last = np.append(c[1:] != c[:-1], True)  # a bar at c[i] keeps every tie, so read the last of each run
+    passing = c[last & (rate >= precision)]
+    return max(float(passing.min()), floor) if len(passing) else 1.01

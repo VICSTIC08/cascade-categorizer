@@ -81,3 +81,14 @@ def test_reliability_bins_match_a_slow_count():
 def test_no_answers_is_an_error_not_a_zero():
     with pytest.raises(ValueError):
         ece(np.array([]), np.array([]))
+
+
+@pytest.mark.parametrize("seed", range(5))
+def test_pick_threshold_matches_trying_every_bar(seed):
+    rng = np.random.default_rng(seed)
+    conf = np.round(rng.random(400), 2)  # rounded, so there are plenty of ties
+    right = (rng.random(400) < conf).astype(float)
+    for precision in (0.8, 0.9, 0.95):
+        passing = [t for t in set(conf.tolist()) if right[conf >= t].mean() >= precision]
+        slow = max(min(passing), 0.5) if passing else 1.01
+        assert pick_threshold(conf, right, precision) == slow
