@@ -160,8 +160,11 @@ def latency(model: Categorizer, lines: list[Line]) -> dict:
     }
 
 
-def replay(lines: list[Line], every: int = 100, start: int = 200, use_model: bool = True) -> dict:
-    """Live through the year one day at a time. The system suggests, the bookkeeper decides, the system learns."""
+def replay(
+    lines: list[Line], every: int = 100, start: int = 200, use_model: bool = True, record: list | None = None
+) -> dict:
+    """Live through the year one day at a time. The system suggests, the bookkeeper decides, the system learns.
+    With `record`, every line's answer and every retrain is appended to it, for the demo page to play back."""
     months: list[Counter] = [Counter() for _ in range(12)]
     retrains = promoted = 0
     first_model: date | None = None
@@ -175,13 +178,18 @@ def replay(lines: list[Line], every: int = 100, start: int = 200, use_model: boo
             todays = days[day]
             for answer, line in zip(suggest(todays, book, serving), todays, strict=True):
                 months[day.month - 1][outcome(answer, line)] += 1
+                if record is not None:
+                    record.append(("line", line, answer))
                 book.observe(payee(line.text), line.day, line.label)
                 labeled.append(line)
                 if use_model and len(labeled) >= start and len(labeled) % every == 0:
                     gate = len(labeled) // 5
                     candidate = train(labeled[:-gate])
                     retrains += 1
-                    if promote(candidate, serving, labeled[-gate:]):
+                    kept = promote(candidate, serving, labeled[-gate:])
+                    if record is not None:
+                        record.append(("model", day, business, kept))
+                    if kept:
                         serving, promoted = candidate, promoted + 1
                         first_model = day if first_model is None else min(first_model, day)
         books[business] = book
